@@ -20,8 +20,43 @@
   <header></header>
 
   <main>
-    <!-- Primeira tela com logo, status e botões (Etapa 2) -->
-    <section id="inicio"></section>
+    <!-- Primeira tela: tudo o que o cliente procura, sem precisar de menu -->
+    <section id="inicio" class="hero">
+      <div class="hero-conteudo">
+        <h1>
+          <img class="hero-logo" src="assets/logos/logo-circular-dourado-480.png"
+               width="480" height="479" alt="Churrascaria Roda Branca, desde 1967">
+        </h1>
+
+        <!-- PENDENTE: status "Aberto agora" e "Hoje: …" entram na Etapa 8, quando chegarem os horários -->
+
+        <div class="hero-acoes">
+          <a class="botao botao-principal" href="#cardapio">
+            <img src="assets/icones/talheres.svg" width="20" height="20" alt="">
+            Ver Cardápio
+          </a>
+          <div class="hero-acoes-secundarias">
+            <!-- PENDENTE: link do delivery. Para ligar: preencha o href e apague o "hidden" -->
+            <a class="botao botao-contorno" href="#" target="_blank" rel="noopener" hidden>Delivery</a>
+            <a class="botao botao-contorno"
+               href="https://www.google.com/maps/search/?api=1&amp;query=Avenida%20Juca%20Stockler%2C%201975%2C%20Passos%20-%20MG"
+               target="_blank" rel="noopener">Como chegar</a>
+          </div>
+        </div>
+
+        <address class="hero-contato">
+          <p>Avenida Juca Stockler, 1975 — Passos/MG</p>
+          <a href="tel:+553535211836">(35) 3521-1836</a>
+        </address>
+      </div>
+
+      <a class="hero-seta" href="#cardapio" aria-label="Ir para o cardápio">
+        <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true">
+          <path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </a>
+    </section>
 
     <!-- Cardápio: o id "cardapio" é o destino do QR code das mesas (/#cardapio). Não renomear. -->
     <section id="cardapio"></section>

@@ -42,6 +42,11 @@ video {
   max-width: 100%;
 }
 
+/* Garante que "hidden" sempre esconde, mesmo em elementos com display definido no CSS */
+[hidden] {
+  display: none !important;
+}
+
 /* Botões e campos usam a fonte do site, não a do navegador */
 button,
 input {
@@ -89,4 +94,105 @@ a {
 :focus-visible {
   outline: 2px solid var(--dourado);
   outline-offset: 3px;
+}
+
+/* ---------- Botões ---------- */
+.botao {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: 48px; /* área de toque acima dos 44px mínimos */
+  padding: 0 1.25rem;
+  border-radius: 4px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.botao:hover {
+  opacity: 0.85;
+}
+
+/* Ação principal. Texto preto: areia sobre dourado tem contraste 3,7 (abaixo de 4,5); preto tem 5,2 */
+.botao-principal {
+  background-color: var(--dourado);
+  color: var(--preto);
+}
+
+.botao-contorno {
+  border: 1px solid var(--areia);
+  color: var(--areia);
+}
+
+/* ---------- Primeira tela (hero) ---------- */
+.hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;  /* reserva para navegadores antigos */
+  min-height: 100svh; /* altura com a barra do navegador visível: nada fica escondido atrás dela */
+  padding: 2rem 1.25rem 0.5rem;
+  text-align: center;
+  /* PENDENTE até o vídeo (Etapa 9): brilho marrom sutil, como brasa. rgb(70 34 15) é o --marrom */
+  background: radial-gradient(circle at 50% 40%, rgb(70 34 15 / 0.6), var(--preto) 70%);
+}
+
+/* margin auto em cima e embaixo: centraliza o conteúdo e empurra a seta para o pé da tela */
+.hero-conteudo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+  width: 100%;
+  margin-block: auto;
+}
+
+.hero-logo {
+  width: 180px; /* mínimo do guia: 170px */
+  height: auto;
+}
+
+.hero-acoes {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  width: 100%;
+  max-width: 22rem; /* no celular ocupa a largura toda; no computador não estica */
+}
+
+/* flex: 1 divide o espaço entre os botões visíveis: com o Delivery escondido, o Como chegar ocupa tudo */
+.hero-acoes-secundarias {
+  display: flex;
+  gap: 0.75rem;
+}
+
+.hero-acoes-secundarias .botao {
+  flex: 1;
+}
+
+.hero-contato {
+  font-style: normal; /* o navegador deixa <address> em itálico */
+}
+
+/* Telefone com área de toque de 44px */
+.hero-contato a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+
+.hero-seta {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  color: var(--dourado);
+}
+
+/* ---------- Telas maiores ---------- */
+@media (min-width: 768px) {
+  .hero-logo {
+    width: 240px;
+  }
 }
