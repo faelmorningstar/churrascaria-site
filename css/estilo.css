@@ -1,0 +1,92 @@
+/* =========================================================
+   Churrascaria Roda Branca: estilo base
+   Mobile primeiro: tudo aqui vale para o celular.
+   Telas maiores serão ajustadas com @media (min-width: ...).
+   ========================================================= */
+
+/* ---------- Variáveis (paleta e fontes da NaMesa) ---------- */
+:root {
+  --preto: #000000;     /* fundo principal */
+  --areia: #F9F6EA;     /* todo o texto e logos; substitui o branco (#FFFFFF proibido) */
+  --dourado: #A17737;   /* destaque principal: botão Ver Cardápio, preços, categoria ativa. Usar pouco */
+  --marrom: #46220F;    /* só superfície (cards, cabeçalho). Nunca texto sobre preto */
+  --terracota: #AA4825; /* destaque raro: ícones, "Fechado agora" */
+  --vermelho: #751717;  /* reservado à faixa de aviso, com texto areia. Nunca texto sobre preto */
+
+  --fonte-titulo: 'Forum', Georgia, serif;
+  --fonte-texto: 'Roboto', Arial, sans-serif;
+
+  /* Barras de rolagem e campos nativos no modo escuro */
+  color-scheme: dark;
+}
+
+/* ---------- Reset ---------- */
+
+/* A largura passa a incluir borda e preenchimento: uma caixa de 300px mede 300px */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* Tira as margens que o navegador coloca sozinho */
+* {
+  margin: 0;
+}
+
+/* Imagens e vídeos nunca estouram a largura da tela */
+img,
+svg,
+video {
+  display: block;
+  max-width: 100%;
+}
+
+/* Botões e campos usam a fonte do site, não a do navegador */
+button,
+input {
+  font: inherit;
+  color: inherit;
+}
+
+/* ---------- Base ---------- */
+html {
+  scroll-behavior: smooth; /* rolagem suave ao tocar nos atalhos */
+}
+
+/* Quem pede menos movimento no sistema não recebe animação de rolagem */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+body {
+  background-color: var(--preto);
+  color: var(--areia);
+  font-family: var(--fonte-texto);
+  font-weight: 400;
+  font-size: 1rem; /* 16px: mínimo legível no celular */
+  line-height: 1.6;
+}
+
+/* Títulos: Forum em caixa alta com letras levemente afastadas (guia da marca) */
+h1,
+h2,
+h3 {
+  font-family: var(--fonte-titulo);
+  font-weight: 400; /* a Forum só tem esse peso */
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  line-height: 1.2;
+}
+
+a {
+  color: inherit;
+}
+
+/* Contorno dourado para quem navega pelo teclado */
+:focus-visible {
+  outline: 2px solid var(--dourado);
+  outline-offset: 3px;
+}

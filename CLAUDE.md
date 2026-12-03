@@ -70,7 +70,6 @@ js/
 - Acompanhamentos dos pratos executivos
 - Confirmação do Café Expresso e do preço da Tilápia à Parmegiana
 - Itens em destaque no cardápio
-- Vídeo da primeira tela (o Rafael está produzindo)
 - Ícones de localização, delivery e telefone (provisórios até a NaMesa entregar)
 
 Use um valor provisório claramente marcado com `<!-- PENDENTE -->` ou `// PENDENTE` onde faltar informação.
