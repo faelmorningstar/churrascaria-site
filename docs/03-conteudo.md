@@ -58,7 +58,8 @@ categorias[]
     precos[]   → { rotulo, valor }. rotulo null = preço único; senão "Meia"/"Inteira" ou "Meio"/"Completo"
     serve      → número de pessoas (ex.: 3 → exibir "Serve 3")
     porcao     → ex.: "9 unid."
-    foto       → caminho esperado da foto principal
+    foto       → caminho da foto principal, ou null quando o item não tem foto (mostrar o espaço neutro)
+    fotosExtras → outras fotos do mesmo item (lista, pode ser vazia), para uso futuro
     destaque   → true para aparecer em "Destaques" (PENDENTE: cliente escolher)
     pendente   → aviso para o Rafael (não exibir no site)
 ```

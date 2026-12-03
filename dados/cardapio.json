@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-02",
+  "atualizadoEm": "2026-12-03",
   "moeda": "BRL",
   "grupos": [
     {
@@ -35,7 +35,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/entradas/entradinha-do-roda-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -51,7 +52,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/entradas/americana-especial-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -67,7 +69,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/entradas/fritas-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -83,7 +86,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/entradas/mandioca-frita-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -99,7 +103,11 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/entradas/isca-de-tilapia-1.jpg",
+          "foto": "assets/fotos/cardapio/isca-de-tilapia1.jpg",
+          "fotosExtras": [
+            "assets/fotos/cardapio/isca-de-tilapia2.jpg",
+            "assets/fotos/cardapio/isca-de-tilapia3.jpg"
+          ],
           "destaque": false,
           "pendente": null
         },
@@ -115,7 +123,11 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/entradas/a-famosa-1.jpg",
+          "foto": "assets/fotos/cardapio/a-famosa-parmegiana1.jpg",
+          "fotosExtras": [
+            "assets/fotos/cardapio/a-famosa-parmegiana2.jpg",
+            "assets/fotos/cardapio/a-famosa-parmegiana3.jpg"
+          ],
           "destaque": false,
           "pendente": null
         },
@@ -131,7 +143,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/entradas/porcao-jumbo-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -147,7 +160,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/entradas/trio-mineiro-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -163,7 +177,11 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/entradas/picanha-fatiada-1.jpg",
+          "foto": "assets/fotos/cardapio/picanha-fatiada1.jpg",
+          "fotosExtras": [
+            "assets/fotos/cardapio/picanha-fatiada2.jpg",
+            "assets/fotos/cardapio/picanha-fatiada3.jpg"
+          ],
           "destaque": false,
           "pendente": null
         },
@@ -179,7 +197,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/entradas/calabresa-na-cachaca-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -195,7 +214,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/entradas/file-a-roda-branca-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -211,7 +231,11 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/entradas/linguicinha-do-expedito-1.jpg",
+          "foto": "assets/fotos/cardapio/linguicinha-do-expedito1.jpg",
+          "fotosExtras": [
+            "assets/fotos/cardapio/linguicinha-do-expedito2.jpg",
+            "assets/fotos/cardapio/linguicinha-do-expedito3.jpg"
+          ],
           "destaque": false,
           "pendente": null
         },
@@ -227,7 +251,8 @@
           ],
           "serve": null,
           "porcao": "9 unid.",
-          "foto": "assets/fotos/entradas/bolinho-de-carne-seca-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -243,7 +268,8 @@
           ],
           "serve": null,
           "porcao": "8 unid.",
-          "foto": "assets/fotos/entradas/kafta-petisco-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -259,7 +285,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/entradas/medalhao-petisco-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -275,7 +302,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/entradas/pao-de-alho-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -291,7 +319,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/entradas/bife-ancho-com-tropeiro-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -307,7 +336,11 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/entradas/chorizo-fatiado-1.jpg",
+          "foto": "assets/fotos/cardapio/chorizo-fatiado1.jpg",
+          "fotosExtras": [
+            "assets/fotos/cardapio/chorizo-fatiado2.jpg",
+            "assets/fotos/cardapio/chorizo-fatiado3.jpg"
+          ],
           "destaque": false,
           "pendente": null
         }
@@ -332,7 +365,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/cortes-a-palito/alcatra-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -348,7 +382,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/cortes-a-palito/lombo-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -364,7 +399,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/cortes-a-palito/file-mignon-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -380,7 +416,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/cortes-a-palito/file-de-frango-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         }
@@ -405,7 +442,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/opcoes-frias/carpaccio-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -421,7 +459,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/opcoes-frias/aperitivo-da-casa-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         }
@@ -446,7 +485,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/saladas/salada-mista-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -462,7 +502,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/saladas/salada-caesar-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -478,7 +519,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/saladas/salada-simples-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         }
@@ -503,7 +545,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/executivos/picanha-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -519,7 +562,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/executivos/alcatra-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -535,7 +579,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/executivos/chorizo-angus-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -551,7 +596,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/executivos/fraldinha-angus-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -567,7 +613,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/executivos/picanha-de-cordeiro-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -583,7 +630,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/executivos/file-mignon-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -599,7 +647,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/executivos/file-mignon-a-parmegiana-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -615,7 +664,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/executivos/file-na-manteiga-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -631,7 +681,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/executivos/lombo-suino-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -647,7 +698,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/executivos/lombo-suino-a-parmegiana-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -663,7 +715,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/executivos/file-de-frango-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -679,7 +732,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/executivos/file-de-frango-a-parmegiana-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -695,7 +749,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/executivos/file-de-tilapia-na-brasa-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -711,7 +766,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/executivos/file-de-tilapia-a-parmegiana-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": "Confirmar: R$ 66 ficou mais barato que a Tilápia na Brasa (R$ 67)"
         }
@@ -740,7 +796,8 @@
           ],
           "serve": 3,
           "porcao": null,
-          "foto": "assets/fotos/especiais/file-na-manteiga-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -760,7 +817,8 @@
           ],
           "serve": 3,
           "porcao": null,
-          "foto": "assets/fotos/especiais/file-a-moda-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -776,7 +834,8 @@
           ],
           "serve": 2,
           "porcao": null,
-          "foto": "assets/fotos/especiais/carre-de-cordeiro-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -796,7 +855,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/especiais/bife-ancho-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -816,7 +876,11 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/especiais/chorizo-argentino-1.jpg",
+          "foto": "assets/fotos/cardapio/chorizo-argentino1.jpg",
+          "fotosExtras": [
+            "assets/fotos/cardapio/chorizo-argentino2.jpg",
+            "assets/fotos/cardapio/chorizo-argentino3.jpg"
+          ],
           "destaque": false,
           "pendente": null
         },
@@ -832,7 +896,8 @@
           ],
           "serve": 3,
           "porcao": null,
-          "foto": "assets/fotos/especiais/tilapia-na-brasa-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -848,7 +913,8 @@
           ],
           "serve": 2,
           "porcao": null,
-          "foto": "assets/fotos/especiais/fraldinha-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         }
@@ -877,7 +943,11 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/parmegianas/file-mignon-a-parmegiana-1.jpg",
+          "foto": "assets/fotos/cardapio/file-a-parmegiana1.jpg",
+          "fotosExtras": [
+            "assets/fotos/cardapio/file-a-parmegiana2.jpg",
+            "assets/fotos/cardapio/file-a-parmegiana3.jpg"
+          ],
           "destaque": false,
           "pendente": null
         },
@@ -897,7 +967,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/parmegianas/file-de-frango-a-parmegiana-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -917,7 +988,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/parmegianas/lombo-suino-a-parmegiana-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -937,7 +1009,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/parmegianas/file-de-tilapia-a-parmegiana-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -953,7 +1026,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/parmegianas/mista-file-e-frango-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -969,7 +1043,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/parmegianas/mista-file-e-lombo-suino-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         }
@@ -998,7 +1073,11 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/churrasco/picanha-1.jpg",
+          "foto": "assets/fotos/cardapio/churrasco-picanha1.jpg",
+          "fotosExtras": [
+            "assets/fotos/cardapio/churrasco-picanha2.jpg",
+            "assets/fotos/cardapio/churrasco-picanha3.jpg"
+          ],
           "destaque": false,
           "pendente": null
         },
@@ -1018,7 +1097,11 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/churrasco/chorizo-1.jpg",
+          "foto": "assets/fotos/cardapio/churrasco-chorizo1.jpg",
+          "fotosExtras": [
+            "assets/fotos/cardapio/churrasco-chorizo2.jpg",
+            "assets/fotos/cardapio/churrasco-chorizo3.jpg"
+          ],
           "destaque": false,
           "pendente": null
         },
@@ -1038,7 +1121,11 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/churrasco/alcatra-1.jpg",
+          "foto": "assets/fotos/cardapio/churrasco-alcatra1.jpg",
+          "fotosExtras": [
+            "assets/fotos/cardapio/churrasco-alcatra2.jpg",
+            "assets/fotos/cardapio/churrasco-alcatra3.jpg"
+          ],
           "destaque": false,
           "pendente": null
         },
@@ -1058,7 +1145,11 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/churrasco/ancho-1.jpg",
+          "foto": "assets/fotos/cardapio/churrasco-bife-ancho1.jpg",
+          "fotosExtras": [
+            "assets/fotos/cardapio/churrasco-bife-ancho2.jpg",
+            "assets/fotos/cardapio/churrasco-bife-ancho3.jpg"
+          ],
           "destaque": false,
           "pendente": null
         },
@@ -1078,7 +1169,11 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/churrasco/lombo-1.jpg",
+          "foto": "assets/fotos/cardapio/churrasco-lombo1.jpg",
+          "fotosExtras": [
+            "assets/fotos/cardapio/churrasco-lombo2.jpg",
+            "assets/fotos/cardapio/churrasco-lombo3.jpg"
+          ],
           "destaque": false,
           "pendente": null
         },
@@ -1098,7 +1193,11 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/churrasco/file-mignon-1.jpg",
+          "foto": "assets/fotos/cardapio/churrasco-file-mignon1.jpg",
+          "fotosExtras": [
+            "assets/fotos/cardapio/churrasco-file-mignon2.jpg",
+            "assets/fotos/cardapio/churrasco-file-mignon3.jpg"
+          ],
           "destaque": false,
           "pendente": null
         },
@@ -1118,7 +1217,11 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/churrasco/picanha-de-cordeiro-1.jpg",
+          "foto": "assets/fotos/cardapio/churrasco-picanha-cordeiro1.jpg",
+          "fotosExtras": [
+            "assets/fotos/cardapio/churrasco-picanha-cordeiro2.jpg",
+            "assets/fotos/cardapio/churrasco-picanha-cordeiro3.jpg"
+          ],
           "destaque": false,
           "pendente": null
         },
@@ -1138,7 +1241,11 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/churrasco/file-de-frango-1.jpg",
+          "foto": "assets/fotos/cardapio/churrasco-file-de-frango1.jpg",
+          "fotosExtras": [
+            "assets/fotos/cardapio/churrasco-file-de-frango2.jpg",
+            "assets/fotos/cardapio/churrasco-file-de-frango3.jpg"
+          ],
           "destaque": false,
           "pendente": null
         }
@@ -1163,7 +1270,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/churrasco-misto/picanha-chorizo-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -1179,7 +1287,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/churrasco-misto/picanha-alcatra-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -1195,7 +1304,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/churrasco-misto/picanha-ancho-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -1211,7 +1321,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/churrasco-misto/picanha-lombo-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -1227,7 +1338,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/churrasco-misto/picanha-cordeiro-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -1243,7 +1355,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/churrasco-misto/picanha-file-mignon-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -1259,7 +1372,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/churrasco-misto/picanha-frango-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -1275,7 +1389,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/churrasco-misto/chorizo-alcatra-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -1291,7 +1406,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/churrasco-misto/chorizo-ancho-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -1307,7 +1423,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/churrasco-misto/chorizo-lombo-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -1323,7 +1440,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/churrasco-misto/chorizo-cordeiro-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -1339,7 +1457,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/churrasco-misto/chorizo-file-mignon-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -1355,7 +1474,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/churrasco-misto/chorizo-frango-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -1371,7 +1491,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/churrasco-misto/alcatra-ancho-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -1387,7 +1508,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/churrasco-misto/alcatra-lombo-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -1403,7 +1525,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/churrasco-misto/alcatra-cordeiro-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -1419,7 +1542,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/churrasco-misto/alcatra-file-mignon-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -1435,7 +1559,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/churrasco-misto/alcatra-frango-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -1451,7 +1576,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/churrasco-misto/lombo-ancho-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -1467,7 +1593,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/churrasco-misto/lombo-cordeiro-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -1483,7 +1610,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/churrasco-misto/lombo-file-mignon-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -1499,7 +1627,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/churrasco-misto/lombo-frango-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -1515,7 +1644,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/churrasco-misto/cordeiro-ancho-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -1531,7 +1661,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/churrasco-misto/cordeiro-file-mignon-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -1547,7 +1678,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/churrasco-misto/cordeiro-frango-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -1563,7 +1695,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/churrasco-misto/file-mignon-ancho-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -1579,7 +1712,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/churrasco-misto/file-mignon-frango-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -1595,7 +1729,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/churrasco-misto/frango-ancho-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         }
@@ -1620,7 +1755,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/guarnicoes/arroz-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -1636,7 +1772,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/guarnicoes/farofa-a-moda-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -1652,7 +1789,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/guarnicoes/arroz-biro-biro-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -1668,7 +1806,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/guarnicoes/feijao-tropeiro-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -1684,7 +1823,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/guarnicoes/tutu-de-feijao-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -1700,7 +1840,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/guarnicoes/feijao-simples-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -1716,7 +1857,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/guarnicoes/batatonese-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -1732,7 +1874,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/guarnicoes/omelete-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -1748,7 +1891,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/guarnicoes/ovo-frito-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -1764,7 +1908,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/guarnicoes/fritas-guarnicao-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         }
@@ -1789,7 +1934,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/kids/file-mignon-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -1805,7 +1951,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/kids/lombo-suino-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -1821,7 +1968,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/kids/file-de-frango-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -1837,7 +1985,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/kids/file-de-tilapia-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         }
@@ -1862,7 +2011,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/lanches/file-mignon-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -1878,7 +2028,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/lanches/lombo-suino-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -1894,7 +2045,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/lanches/file-de-frango-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         }
@@ -1919,7 +2071,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/aguas/sao-lourenco-com-gas-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -1935,7 +2088,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/aguas/sao-lourenco-sem-gas-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -1951,7 +2105,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/aguas/prata-com-gas-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -1967,7 +2122,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/aguas/prata-sem-gas-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         }
@@ -2004,7 +2160,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/refrigerantes-e-sucos/refrigerante-ks-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -2020,7 +2177,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/refrigerantes-e-sucos/refrigerante-lata-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -2036,7 +2194,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/refrigerantes-e-sucos/tonica-lata-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -2052,7 +2211,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/refrigerantes-e-sucos/h2o-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -2068,7 +2228,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/refrigerantes-e-sucos/suco-natural-jarra-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -2084,7 +2245,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/refrigerantes-e-sucos/suco-natural-copo-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -2100,7 +2262,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/refrigerantes-e-sucos/suco-natural-com-leite-jarra-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -2116,7 +2279,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/refrigerantes-e-sucos/suco-natural-com-leite-copo-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -2132,7 +2296,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/refrigerantes-e-sucos/suco-lata-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         }
@@ -2157,7 +2322,11 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/chopps/brahma-1.jpg",
+          "foto": "assets/fotos/cardapio/chopp1.jpg",
+          "fotosExtras": [
+            "assets/fotos/cardapio/chopp2.jpg",
+            "assets/fotos/cardapio/chopp3.jpg"
+          ],
           "destaque": false,
           "pendente": null
         },
@@ -2173,7 +2342,11 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/chopps/brahma-black-1.jpg",
+          "foto": "assets/fotos/cardapio/chopp1.jpg",
+          "fotosExtras": [
+            "assets/fotos/cardapio/chopp2.jpg",
+            "assets/fotos/cardapio/chopp3.jpg"
+          ],
           "destaque": false,
           "pendente": null
         },
@@ -2189,7 +2362,11 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/chopps/antarctica-1.jpg",
+          "foto": "assets/fotos/cardapio/chopp1.jpg",
+          "fotosExtras": [
+            "assets/fotos/cardapio/chopp2.jpg",
+            "assets/fotos/cardapio/chopp3.jpg"
+          ],
           "destaque": false,
           "pendente": null
         },
@@ -2205,7 +2382,11 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/chopps/stella-pure-gold-1.jpg",
+          "foto": "assets/fotos/cardapio/chopp1.jpg",
+          "fotosExtras": [
+            "assets/fotos/cardapio/chopp2.jpg",
+            "assets/fotos/cardapio/chopp3.jpg"
+          ],
           "destaque": false,
           "pendente": null
         }
@@ -2230,7 +2411,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/cervejas-garrafa/original-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -2246,7 +2428,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/cervejas-garrafa/antarctica-pilsen-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -2262,7 +2445,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/cervejas-garrafa/brahma-pilsen-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -2278,7 +2462,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/cervejas-garrafa/corona-extra-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -2294,7 +2479,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/cervejas-garrafa/stella-artois-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -2310,7 +2496,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/cervejas-garrafa/stella-pure-gold-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -2326,7 +2513,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/cervejas-garrafa/spaten-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -2342,7 +2530,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/cervejas-garrafa/colorado-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -2358,7 +2547,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/cervejas-garrafa/patagonia-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         }
@@ -2383,7 +2573,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/long-necks/stella-artois-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -2399,7 +2590,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/long-necks/stella-pure-gold-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -2415,7 +2607,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/long-necks/corona-extra-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -2431,7 +2624,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/long-necks/corona-cero-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -2447,7 +2641,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/long-necks/budweiser-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -2463,7 +2658,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/long-necks/brahma-malzbier-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -2479,7 +2675,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/long-necks/caracu-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         }
@@ -2504,7 +2701,11 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/drinks/caipirinha-do-roda-1.jpg",
+          "foto": "assets/fotos/cardapio/caipirinha1.jpg",
+          "fotosExtras": [
+            "assets/fotos/cardapio/caipirinha2.jpg",
+            "assets/fotos/cardapio/caipirinha3.jpg"
+          ],
           "destaque": false,
           "pendente": null
         },
@@ -2520,7 +2721,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/drinks/caipiroska-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -2536,7 +2738,11 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/drinks/caipifruta-cachaca-1.jpg",
+          "foto": "assets/fotos/cardapio/caipifruta1.jpg",
+          "fotosExtras": [
+            "assets/fotos/cardapio/caipifruta2.jpg",
+            "assets/fotos/cardapio/caipifruta3.jpg"
+          ],
           "destaque": false,
           "pendente": null
         },
@@ -2552,7 +2758,11 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/drinks/caipifruta-vodka-1.jpg",
+          "foto": "assets/fotos/cardapio/caipifruta1.jpg",
+          "fotosExtras": [
+            "assets/fotos/cardapio/caipifruta2.jpg",
+            "assets/fotos/cardapio/caipifruta3.jpg"
+          ],
           "destaque": false,
           "pendente": null
         },
@@ -2568,7 +2778,11 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/drinks/cozumel-chopp-1.jpg",
+          "foto": "assets/fotos/cardapio/cozumel1.jpg",
+          "fotosExtras": [
+            "assets/fotos/cardapio/cozumel2.jpg",
+            "assets/fotos/cardapio/cozumel3.jpg"
+          ],
           "destaque": false,
           "pendente": null
         },
@@ -2584,7 +2798,11 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/drinks/cozumel-long-neck-1.jpg",
+          "foto": "assets/fotos/cardapio/cozumel1.jpg",
+          "fotosExtras": [
+            "assets/fotos/cardapio/cozumel2.jpg",
+            "assets/fotos/cardapio/cozumel3.jpg"
+          ],
           "destaque": false,
           "pendente": null
         },
@@ -2600,7 +2818,11 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/drinks/cozumel-sem-alcool-1.jpg",
+          "foto": "assets/fotos/cardapio/cozumel1.jpg",
+          "fotosExtras": [
+            "assets/fotos/cardapio/cozumel2.jpg",
+            "assets/fotos/cardapio/cozumel3.jpg"
+          ],
           "destaque": false,
           "pendente": null
         },
@@ -2616,7 +2838,11 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/drinks/gin-tonica-tanqueray-1.jpg",
+          "foto": "assets/fotos/cardapio/gin-tonica-tanqueray1.jpg",
+          "fotosExtras": [
+            "assets/fotos/cardapio/gin-tonica-tanqueray2.jpg",
+            "assets/fotos/cardapio/gin-tonica-tanqueray3.jpg"
+          ],
           "destaque": false,
           "pendente": null
         },
@@ -2632,7 +2858,11 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/drinks/aperol-spritz-1.jpg",
+          "foto": "assets/fotos/cardapio/aperol-spritz1.jpg",
+          "fotosExtras": [
+            "assets/fotos/cardapio/aperol-spritz2.jpg",
+            "assets/fotos/cardapio/aperol-spritz3.jpg"
+          ],
           "destaque": false,
           "pendente": null
         },
@@ -2648,7 +2878,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/drinks/moscow-mule-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -2664,7 +2895,11 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/drinks/gin-gin-mule-1.jpg",
+          "foto": "assets/fotos/cardapio/gin-mule1.jpg",
+          "fotosExtras": [
+            "assets/fotos/cardapio/gin-mule2.jpg",
+            "assets/fotos/cardapio/gin-mule3.jpg"
+          ],
           "destaque": false,
           "pendente": null
         },
@@ -2680,7 +2915,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/drinks/whisky-sour-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -2696,7 +2932,11 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/drinks/negroni-1.jpg",
+          "foto": "assets/fotos/cardapio/negroni1.jpg",
+          "fotosExtras": [
+            "assets/fotos/cardapio/negroni2.jpg",
+            "assets/fotos/cardapio/negroni3.jpg"
+          ],
           "destaque": false,
           "pendente": null
         },
@@ -2712,7 +2952,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/drinks/fitzgerald-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -2728,7 +2969,11 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/drinks/dry-martini-1.jpg",
+          "foto": "assets/fotos/cardapio/dry-martini1.jpg",
+          "fotosExtras": [
+            "assets/fotos/cardapio/dry-martini2.jpg",
+            "assets/fotos/cardapio/dry-martini3.jpg"
+          ],
           "destaque": false,
           "pendente": null
         },
@@ -2744,7 +2989,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/drinks/cosmopolitan-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -2760,7 +3006,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/drinks/carajillo-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -2776,7 +3023,11 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/drinks/mojito-1.jpg",
+          "foto": "assets/fotos/cardapio/mojito1.jpg",
+          "fotosExtras": [
+            "assets/fotos/cardapio/mojito2.jpg",
+            "assets/fotos/cardapio/mojito3.jpg"
+          ],
           "destaque": false,
           "pendente": null
         },
@@ -2792,7 +3043,11 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/drinks/margarita-1.jpg",
+          "foto": "assets/fotos/cardapio/margarita1.jpg",
+          "fotosExtras": [
+            "assets/fotos/cardapio/margarita2.jpg",
+            "assets/fotos/cardapio/margarita3.jpg"
+          ],
           "destaque": false,
           "pendente": null
         },
@@ -2808,7 +3063,11 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/drinks/cuba-libre-1.jpg",
+          "foto": "assets/fotos/cardapio/cuba-libre1.jpg",
+          "fotosExtras": [
+            "assets/fotos/cardapio/cuba-libre2.jpg",
+            "assets/fotos/cardapio/cuba-libre3.jpg"
+          ],
           "destaque": false,
           "pendente": null
         },
@@ -2824,7 +3083,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/drinks/batida-de-frutas-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -2840,7 +3100,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/drinks/batida-de-frutas-sem-alcool-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -2856,7 +3117,11 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/drinks/pina-colada-1.jpg",
+          "foto": "assets/fotos/cardapio/pina-colada1.jpg",
+          "fotosExtras": [
+            "assets/fotos/cardapio/pina-colada2.jpg",
+            "assets/fotos/cardapio/pina-colada3.jpg"
+          ],
           "destaque": false,
           "pendente": null
         },
@@ -2872,7 +3137,11 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/drinks/sex-on-the-beach-1.jpg",
+          "foto": "assets/fotos/cardapio/sex-on-the-beach1.jpg",
+          "fotosExtras": [
+            "assets/fotos/cardapio/sex-on-the-beach2.jpg",
+            "assets/fotos/cardapio/sex-on-the-beach3.jpg"
+          ],
           "destaque": false,
           "pendente": null
         },
@@ -2888,7 +3157,11 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/drinks/espanhola-1.jpg",
+          "foto": "assets/fotos/cardapio/espanhola1.jpg",
+          "fotosExtras": [
+            "assets/fotos/cardapio/espanhola2.jpg",
+            "assets/fotos/cardapio/espanhola3.jpg"
+          ],
           "destaque": false,
           "pendente": null
         }
@@ -2913,7 +3186,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/doses/whisky-chivas-regal-12-anos-80-ml-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -2929,7 +3203,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/doses/whisky-chivas-regal-18-anos-80-ml-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -2945,7 +3220,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/doses/whisky-johnnie-walker-black-80-ml-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -2961,7 +3237,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/doses/whisky-johnnie-walker-red-80-ml-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -2977,7 +3254,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/doses/vodka-absolut-50-ml-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -2993,7 +3271,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/doses/campari-50-ml-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -3009,7 +3288,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/doses/tequila-jose-cuervo-gold-50-ml-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -3025,7 +3305,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/doses/tequila-jose-cuervo-silver-50-ml-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -3041,7 +3322,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/doses/rum-bacardi-50-ml-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -3057,7 +3339,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/doses/conhaque-presidente-50-ml-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -3073,7 +3356,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/doses/cachaca-mineira-50-ml-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         }
@@ -3098,7 +3382,11 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/sobremesas/petit-gateau-1.jpg",
+          "foto": "assets/fotos/cardapio/petit-gateau1.jpg",
+          "fotosExtras": [
+            "assets/fotos/cardapio/petit-gateau2.jpg",
+            "assets/fotos/cardapio/petit-gateau3.jpg"
+          ],
           "destaque": false,
           "pendente": null
         },
@@ -3114,7 +3402,11 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/sobremesas/goiabada-cascao-com-sorvete-de-queijo-1.jpg",
+          "foto": "assets/fotos/cardapio/goiaba-cascao-com-sorvete1.jpg",
+          "fotosExtras": [
+            "assets/fotos/cardapio/goiaba-cascao-com-sorvete2.jpg",
+            "assets/fotos/cardapio/goiaba-cascao-com-sorvete3.jpg"
+          ],
           "destaque": false,
           "pendente": null
         },
@@ -3130,7 +3422,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/sobremesas/brownie-gateau-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -3146,7 +3439,11 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/sobremesas/creme-de-papaya-com-cassis-1.jpg",
+          "foto": "assets/fotos/cardapio/creme-de-papaya1.jpg",
+          "fotosExtras": [
+            "assets/fotos/cardapio/creme-de-papaya2.jpg",
+            "assets/fotos/cardapio/creme-de-papaya3.jpg"
+          ],
           "destaque": false,
           "pendente": null
         },
@@ -3162,7 +3459,11 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/sobremesas/pratim-de-mineiro-1.jpg",
+          "foto": "assets/fotos/cardapio/pratim-mineiro1.jpg",
+          "fotosExtras": [
+            "assets/fotos/cardapio/pratim-mineiro2.jpg",
+            "assets/fotos/cardapio/pratim-mineiro3.jpg"
+          ],
           "destaque": false,
           "pendente": null
         },
@@ -3178,7 +3479,11 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/sobremesas/pudim-canastra-1.jpg",
+          "foto": "assets/fotos/cardapio/pudim-canastra1.jpg",
+          "fotosExtras": [
+            "assets/fotos/cardapio/pudim-canastra2.jpg",
+            "assets/fotos/cardapio/pudim-canastra3.jpg"
+          ],
           "destaque": false,
           "pendente": null
         },
@@ -3194,7 +3499,11 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/sobremesas/arroz-doce-1.jpg",
+          "foto": "assets/fotos/cardapio/arroz-doce1.jpg",
+          "fotosExtras": [
+            "assets/fotos/cardapio/arroz-doce2.jpg",
+            "assets/fotos/cardapio/arroz-doce3.jpg"
+          ],
           "destaque": false,
           "pendente": null
         },
@@ -3210,7 +3519,11 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/sobremesas/coalhada-do-roda-1.jpg",
+          "foto": "assets/fotos/cardapio/coalhada-do-roda1.jpg",
+          "fotosExtras": [
+            "assets/fotos/cardapio/coalhada-do-roda2.jpg",
+            "assets/fotos/cardapio/coalhada-do-roda3.jpg"
+          ],
           "destaque": false,
           "pendente": null
         }
@@ -3235,7 +3548,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/cafes/cafe-expresso-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": "não veio na resposta — continua no cardápio?"
         },
@@ -3251,7 +3565,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/cafes/cappuccino-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         }
@@ -3276,7 +3591,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/licores/amarula-60-ml-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         },
@@ -3292,7 +3608,8 @@
           ],
           "serve": null,
           "porcao": null,
-          "foto": "assets/fotos/licores/licor-43-60-ml-1.jpg",
+          "foto": null,
+          "fotosExtras": [],
           "destaque": false,
           "pendente": null
         }

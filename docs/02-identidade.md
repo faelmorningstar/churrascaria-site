@@ -76,4 +76,10 @@ SVGs de uma cor só, criados pela NaMesa. No site, troque o `fill` por `currentC
 
 Estilo do guia: **luz quente e natural, fundo desfocado**, enquadramentos variados. Nas fotos de produto, evite moldura branca. Os cards usam fundo marrom.
 
-Convenção de nomes: `assets/fotos/<id-da-categoria>/<id-do-item>-1.jpg`, onde `-1` é a foto principal. Os ids estão no `cardapio.json`.
+**Onde ficam:**
+- `assets/fotos/cardapio/`: versões **comprimidas para web** (lado maior 1200px, cerca de 140 KB cada). **É a pasta que o site usa** e que entra no git.
+- `assets/fotos/cardapio-imagens/`: originais em alta resolução. Fica **fora do git** (`.gitignore`) e nunca é usada pelo site.
+
+Nome dos arquivos: `<nome><número>.jpg`, sem hífen antes do número (ex.: `picanha-fatiada1.jpg`). O número 1 é a foto principal.
+
+**Nunca monte o caminho da foto a partir do nome do item.** O caminho certo está no campo `foto` de cada item no `cardapio.json`, porque alguns nomes de arquivo são diferentes do id (ex.: `gin-mule1.jpg` é a foto do item `gin-gin-mule`), e uma foto pode servir a mais de um item (os 4 chopps usam `chopp1.jpg`).
