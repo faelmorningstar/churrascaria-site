@@ -1,0 +1,3302 @@
+{
+  "atualizadoEm": "2026-12-02",
+  "moeda": "BRL",
+  "grupos": [
+    {
+      "id": "comidas",
+      "nome": "Comidas"
+    },
+    {
+      "id": "bebidas",
+      "nome": "Bebidas"
+    },
+    {
+      "id": "para-finalizar",
+      "nome": "Para Finalizar"
+    }
+  ],
+  "categorias": [
+    {
+      "id": "entradas",
+      "nome": "Entradas e Petiscos",
+      "grupo": "comidas",
+      "observacao": null,
+      "pendente": null,
+      "itens": [
+        {
+          "id": "entradinha-do-roda",
+          "nome": "Entradinha do Roda",
+          "descricao": "Torradas tradicionais do Roda, farofinha e vinagrete.",
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 20.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/entradas/entradinha-do-roda-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "americana-especial",
+          "nome": "Americana Especial",
+          "descricao": "Fritas com mussarela e bacon. Acompanha molho de maionese trufado.",
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 58.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/entradas/americana-especial-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "fritas",
+          "nome": "Fritas",
+          "descricao": "Acompanha ketchup e molho da casa.",
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 37.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/entradas/fritas-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "mandioca-frita",
+          "nome": "Mandioca Frita",
+          "descricao": "Mandioca bolinha.",
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 36.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/entradas/mandioca-frita-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "isca-de-tilapia",
+          "nome": "Isca de Tilápia",
+          "descricao": "Iscas de filé de tilápia acompanhadas de molho tártaro.",
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 87.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/entradas/isca-de-tilapia-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "a-famosa",
+          "nome": "A Famosa",
+          "descricao": "A famosa parmegiana do Roda em uma versão gratinada para beliscar.",
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 108.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/entradas/a-famosa-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "porcao-jumbo",
+          "nome": "Porção Jumbo",
+          "descricao": "Lombo e alcatra em cubos, fritas, mandioca e molho da casa.",
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 142.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/entradas/porcao-jumbo-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "trio-mineiro",
+          "nome": "Trio Mineiro",
+          "descricao": "Alcatra em cubos, fritas, mandioca frita e molho da casa.",
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 124.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/entradas/trio-mineiro-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "picanha-fatiada",
+          "nome": "Picanha Fatiada",
+          "descricao": "Picanha grelhada e fatiada. Acompanha entradinha do Roda.",
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 124.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/entradas/picanha-fatiada-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "calabresa-na-cachaca",
+          "nome": "Calabresa na Cachaça",
+          "descricao": "Calabresa fatiada grelhada com cebola, flambada na cachaça.",
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 39.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/entradas/calabresa-na-cachaca-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "file-a-roda-branca",
+          "nome": "Filé à Roda Branca",
+          "descricao": "Cubos de filé mignon e palmito cobertos por mussarela derretida. Acompanha torrada.",
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 159.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/entradas/file-a-roda-branca-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "linguicinha-do-expedito",
+          "nome": "Linguicinha do Expedito",
+          "descricao": "Linguicinha artesanal tradicional de Passos.",
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 64.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/entradas/linguicinha-do-expedito-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "bolinho-de-carne-seca",
+          "nome": "Bolinho de Carne-Seca",
+          "descricao": "Bolinho tradicional mineiro crocante por fora e cremoso por dentro.",
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 54.0
+            }
+          ],
+          "serve": null,
+          "porcao": "9 unid.",
+          "foto": "assets/fotos/entradas/bolinho-de-carne-seca-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "kafta-petisco",
+          "nome": "Kafta Petisco",
+          "descricao": "Bolinhas de kafta de cordeiro empalitadas dispostas em molho da casa.",
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 89.0
+            }
+          ],
+          "serve": null,
+          "porcao": "8 unid.",
+          "foto": "assets/fotos/entradas/kafta-petisco-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "medalhao-petisco",
+          "nome": "Medalhão Petisco",
+          "descricao": "Mini medalhões de filé mignon, empalitados e servidos com molho barbecue artesanal.",
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 59.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/entradas/medalhao-petisco-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "pao-de-alho",
+          "nome": "Pão de Alho",
+          "descricao": "Pão de alho da casa feito na brasa.",
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 31.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/entradas/pao-de-alho-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "bife-ancho-com-tropeiro",
+          "nome": "Bife Ancho com Tropeiro",
+          "descricao": "3 bifes anchos. Acompanha tropeiro, vinagrete e torrada.",
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 221.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/entradas/bife-ancho-com-tropeiro-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "chorizo-fatiado",
+          "nome": "Chorizo Fatiado",
+          "descricao": "Contra-filé Angus grelhado e fatiado. Acompanha entradinha do Roda.",
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 129.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/entradas/chorizo-fatiado-1.jpg",
+          "destaque": false,
+          "pendente": null
+        }
+      ]
+    },
+    {
+      "id": "cortes-a-palito",
+      "nome": "Cortes à Palito",
+      "grupo": "comidas",
+      "observacao": "Acebolados na chapa. Acompanham torrada.",
+      "pendente": null,
+      "itens": [
+        {
+          "id": "alcatra",
+          "nome": "Alcatra",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 99.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/cortes-a-palito/alcatra-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "lombo",
+          "nome": "Lombo",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 89.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/cortes-a-palito/lombo-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "file-mignon",
+          "nome": "Filé Mignon",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 144.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/cortes-a-palito/file-mignon-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "file-de-frango",
+          "nome": "Filé de Frango",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 46.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/cortes-a-palito/file-de-frango-1.jpg",
+          "destaque": false,
+          "pendente": null
+        }
+      ]
+    },
+    {
+      "id": "opcoes-frias",
+      "nome": "Opções Frias",
+      "grupo": "comidas",
+      "observacao": null,
+      "pendente": null,
+      "itens": [
+        {
+          "id": "carpaccio",
+          "nome": "Carpaccio",
+          "descricao": "Finas lâminas de carne bovina crua, temperadas com molho especial e lascas de parmesão. Acompanha torrada.",
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 63.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/opcoes-frias/carpaccio-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "aperitivo-da-casa",
+          "nome": "Aperitivo da Casa",
+          "descricao": "Trio de palmito açaí, azeitonas e tomate temperado. Acompanha torrada.",
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 37.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/opcoes-frias/aperitivo-da-casa-1.jpg",
+          "destaque": false,
+          "pendente": null
+        }
+      ]
+    },
+    {
+      "id": "saladas",
+      "nome": "Saladas",
+      "grupo": "comidas",
+      "observacao": null,
+      "pendente": null,
+      "itens": [
+        {
+          "id": "salada-mista",
+          "nome": "Salada Mista",
+          "descricao": "Alface fresca, rúcula, palmito, tomate, cebola, ervilha, batata cozida e ovo cozido.",
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 57.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/saladas/salada-mista-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "salada-caesar",
+          "nome": "Salada Caesar",
+          "descricao": "Alface fresca, croutons crocantes, queijo parmesão em lascas e molho Caesar.",
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 59.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/saladas/salada-caesar-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "salada-simples",
+          "nome": "Salada Simples",
+          "descricao": "Alface, tomate, cebola, azeitona e ovo cozido.",
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 22.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/saladas/salada-simples-1.jpg",
+          "destaque": false,
+          "pendente": null
+        }
+      ]
+    },
+    {
+      "id": "executivos",
+      "nome": "Pratos Executivos",
+      "grupo": "comidas",
+      "observacao": null,
+      "pendente": "Acompanhamentos dos executivos: cliente define se mantém ou troca",
+      "itens": [
+        {
+          "id": "picanha",
+          "nome": "Picanha",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 72.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/executivos/picanha-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "alcatra",
+          "nome": "Alcatra",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 69.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/executivos/alcatra-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "chorizo-angus",
+          "nome": "Chorizo Angus",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 76.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/executivos/chorizo-angus-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "fraldinha-angus",
+          "nome": "Fraldinha Angus",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 72.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/executivos/fraldinha-angus-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "picanha-de-cordeiro",
+          "nome": "Picanha de Cordeiro",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 72.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/executivos/picanha-de-cordeiro-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "file-mignon",
+          "nome": "Filé Mignon",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 82.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/executivos/file-mignon-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "file-mignon-a-parmegiana",
+          "nome": "Filé Mignon à Parmegiana",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 84.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/executivos/file-mignon-a-parmegiana-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "file-na-manteiga",
+          "nome": "Filé na Manteiga",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 72.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/executivos/file-na-manteiga-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "lombo-suino",
+          "nome": "Lombo Suíno",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 60.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/executivos/lombo-suino-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "lombo-suino-a-parmegiana",
+          "nome": "Lombo Suíno à Parmegiana",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 69.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/executivos/lombo-suino-a-parmegiana-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "file-de-frango",
+          "nome": "Filé de Frango",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 60.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/executivos/file-de-frango-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "file-de-frango-a-parmegiana",
+          "nome": "Filé de Frango à Parmegiana",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 69.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/executivos/file-de-frango-a-parmegiana-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "file-de-tilapia-na-brasa",
+          "nome": "Filé de Tilápia na Brasa",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 67.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/executivos/file-de-tilapia-na-brasa-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "file-de-tilapia-a-parmegiana",
+          "nome": "Filé de Tilápia à Parmegiana",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 66.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/executivos/file-de-tilapia-a-parmegiana-1.jpg",
+          "destaque": false,
+          "pendente": "Confirmar: R$ 66 ficou mais barato que a Tilápia na Brasa (R$ 67)"
+        }
+      ]
+    },
+    {
+      "id": "especiais",
+      "nome": "Especiais da Casa",
+      "grupo": "comidas",
+      "observacao": null,
+      "pendente": null,
+      "itens": [
+        {
+          "id": "file-na-manteiga",
+          "nome": "Filé na Manteiga",
+          "descricao": "Filé mignon com palmito e manteiga. Acompanha arroz, salada e entradinha do Roda.",
+          "precos": [
+            {
+              "rotulo": "Meia",
+              "valor": 196.0
+            },
+            {
+              "rotulo": "Inteira",
+              "valor": 245.0
+            }
+          ],
+          "serve": 3,
+          "porcao": null,
+          "foto": "assets/fotos/especiais/file-na-manteiga-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "file-a-moda",
+          "nome": "Filé à Moda",
+          "descricao": "Filé tradicional da casa sobreposto pela famosa farofa à moda. Acompanha arroz, fritas e entradinha do Roda.",
+          "precos": [
+            {
+              "rotulo": "Meia",
+              "valor": 210.0
+            },
+            {
+              "rotulo": "Inteira",
+              "valor": 262.0
+            }
+          ],
+          "serve": 3,
+          "porcao": null,
+          "foto": "assets/fotos/especiais/file-a-moda-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "carre-de-cordeiro",
+          "nome": "Carré de Cordeiro",
+          "descricao": "Corte francês sofisticado composto pelo lombo central do borrego e pelas costelas, grelhado na brasa. Acompanha molho de hortelã, arroz, salada e entradinha do Roda.",
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 179.0
+            }
+          ],
+          "serve": 2,
+          "porcao": null,
+          "foto": "assets/fotos/especiais/carre-de-cordeiro-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "bife-ancho",
+          "nome": "Bife Ancho",
+          "descricao": "Corte argentino alto de carne nobre e sabor intenso, também conhecido como filé de costela, grelhado na brasa. Acompanha salada, arroz e entradinha do Roda.",
+          "precos": [
+            {
+              "rotulo": "Meia",
+              "valor": 200.0
+            },
+            {
+              "rotulo": "Inteira",
+              "valor": 249.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/especiais/bife-ancho-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "chorizo-argentino",
+          "nome": "Chorizo Argentino",
+          "descricao": "Corte argentino alto de carne nobre e sabor intenso, também conhecido como contra-filé Angus, grelhado na brasa. Acompanha arroz, tropeiro, salada e entradinha do Roda.",
+          "precos": [
+            {
+              "rotulo": "Meia",
+              "valor": 182.0
+            },
+            {
+              "rotulo": "Inteira",
+              "valor": 229.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/especiais/chorizo-argentino-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "tilapia-na-brasa",
+          "nome": "Tilápia na Brasa",
+          "descricao": "Filés de tilápia assados na brasa, salteados na manteiga com alcaparras e batatas cozidas. Acompanha arroz, salada e entradinha do Roda.",
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 201.0
+            }
+          ],
+          "serve": 3,
+          "porcao": null,
+          "foto": "assets/fotos/especiais/tilapia-na-brasa-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "fraldinha",
+          "nome": "Fraldinha",
+          "descricao": "Fraldinha Angus fatiada regada por molho chimichurri. Acompanha salada, arroz, fritas e entradinha do Roda.",
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 228.0
+            }
+          ],
+          "serve": 2,
+          "porcao": null,
+          "foto": "assets/fotos/especiais/fraldinha-1.jpg",
+          "destaque": false,
+          "pendente": null
+        }
+      ]
+    },
+    {
+      "id": "parmegianas",
+      "nome": "Parmegianas",
+      "grupo": "comidas",
+      "observacao": "Acompanham arroz, fritas e entradinha do Roda.",
+      "pendente": null,
+      "itens": [
+        {
+          "id": "file-mignon-a-parmegiana",
+          "nome": "Filé Mignon à Parmegiana",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": "Meia",
+              "valor": 185.0
+            },
+            {
+              "rotulo": "Inteira",
+              "valor": 252.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/parmegianas/file-mignon-a-parmegiana-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "file-de-frango-a-parmegiana",
+          "nome": "Filé de Frango à Parmegiana",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": "Meia",
+              "valor": 160.0
+            },
+            {
+              "rotulo": "Inteira",
+              "valor": 210.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/parmegianas/file-de-frango-a-parmegiana-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "lombo-suino-a-parmegiana",
+          "nome": "Lombo Suíno à Parmegiana",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": "Meia",
+              "valor": 160.0
+            },
+            {
+              "rotulo": "Inteira",
+              "valor": 210.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/parmegianas/lombo-suino-a-parmegiana-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "file-de-tilapia-a-parmegiana",
+          "nome": "Filé de Tilápia à Parmegiana",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": "Meia",
+              "valor": 186.0
+            },
+            {
+              "rotulo": "Inteira",
+              "valor": 234.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/parmegianas/file-de-tilapia-a-parmegiana-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "mista-file-e-frango",
+          "nome": "Mista Filé e Frango",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 232.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/parmegianas/mista-file-e-frango-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "mista-file-e-lombo-suino",
+          "nome": "Mista Filé e Lombo Suíno",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 234.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/parmegianas/mista-file-e-lombo-suino-1.jpg",
+          "destaque": false,
+          "pendente": null
+        }
+      ]
+    },
+    {
+      "id": "churrasco",
+      "nome": "Churrasco",
+      "grupo": "comidas",
+      "observacao": "Cortes individuais, em porção meia ou completa.",
+      "pendente": null,
+      "itens": [
+        {
+          "id": "picanha",
+          "nome": "Picanha",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": "Meio",
+              "valor": 189.0
+            },
+            {
+              "rotulo": "Completo",
+              "valor": 239.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/churrasco/picanha-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "chorizo",
+          "nome": "Chorizo",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": "Meio",
+              "valor": 172.0
+            },
+            {
+              "rotulo": "Completo",
+              "valor": 214.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/churrasco/chorizo-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "alcatra",
+          "nome": "Alcatra",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": "Meio",
+              "valor": 166.0
+            },
+            {
+              "rotulo": "Completo",
+              "valor": 212.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/churrasco/alcatra-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "ancho",
+          "nome": "Ancho",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": "Meio",
+              "valor": 182.0
+            },
+            {
+              "rotulo": "Completo",
+              "valor": 229.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/churrasco/ancho-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "lombo",
+          "nome": "Lombo",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": "Meio",
+              "valor": 159.0
+            },
+            {
+              "rotulo": "Completo",
+              "valor": 201.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/churrasco/lombo-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "file-mignon",
+          "nome": "Filé Mignon",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": "Meio",
+              "valor": 182.0
+            },
+            {
+              "rotulo": "Completo",
+              "valor": 248.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/churrasco/file-mignon-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "picanha-de-cordeiro",
+          "nome": "Picanha de Cordeiro",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": "Meio",
+              "valor": 189.0
+            },
+            {
+              "rotulo": "Completo",
+              "valor": 239.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/churrasco/picanha-de-cordeiro-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "file-de-frango",
+          "nome": "Filé de Frango",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": "Meio",
+              "valor": 159.0
+            },
+            {
+              "rotulo": "Completo",
+              "valor": 201.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/churrasco/file-de-frango-1.jpg",
+          "destaque": false,
+          "pendente": null
+        }
+      ]
+    },
+    {
+      "id": "churrasco-misto",
+      "nome": "Churrasco Misto",
+      "grupo": "comidas",
+      "observacao": "Porção completa com dois cortes.",
+      "pendente": null,
+      "itens": [
+        {
+          "id": "picanha-chorizo",
+          "nome": "Picanha + Chorizo",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 239.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/churrasco-misto/picanha-chorizo-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "picanha-alcatra",
+          "nome": "Picanha + Alcatra",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 239.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/churrasco-misto/picanha-alcatra-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "picanha-ancho",
+          "nome": "Picanha + Ancho",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 269.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/churrasco-misto/picanha-ancho-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "picanha-lombo",
+          "nome": "Picanha + Lombo",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 229.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/churrasco-misto/picanha-lombo-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "picanha-cordeiro",
+          "nome": "Picanha + Cordeiro",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 239.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/churrasco-misto/picanha-cordeiro-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "picanha-file-mignon",
+          "nome": "Picanha + Filé Mignon",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 269.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/churrasco-misto/picanha-file-mignon-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "picanha-frango",
+          "nome": "Picanha + Frango",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 214.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/churrasco-misto/picanha-frango-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "chorizo-alcatra",
+          "nome": "Chorizo + Alcatra",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 229.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/churrasco-misto/chorizo-alcatra-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "chorizo-ancho",
+          "nome": "Chorizo + Ancho",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 249.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/churrasco-misto/chorizo-ancho-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "chorizo-lombo",
+          "nome": "Chorizo + Lombo",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 214.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/churrasco-misto/chorizo-lombo-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "chorizo-cordeiro",
+          "nome": "Chorizo + Cordeiro",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 249.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/churrasco-misto/chorizo-cordeiro-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "chorizo-file-mignon",
+          "nome": "Chorizo + Filé Mignon",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 249.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/churrasco-misto/chorizo-file-mignon-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "chorizo-frango",
+          "nome": "Chorizo + Frango",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 214.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/churrasco-misto/chorizo-frango-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "alcatra-ancho",
+          "nome": "Alcatra + Ancho",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 239.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/churrasco-misto/alcatra-ancho-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "alcatra-lombo",
+          "nome": "Alcatra + Lombo",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 214.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/churrasco-misto/alcatra-lombo-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "alcatra-cordeiro",
+          "nome": "Alcatra + Cordeiro",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 239.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/churrasco-misto/alcatra-cordeiro-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "alcatra-file-mignon",
+          "nome": "Alcatra + Filé Mignon",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 239.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/churrasco-misto/alcatra-file-mignon-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "alcatra-frango",
+          "nome": "Alcatra + Frango",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 214.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/churrasco-misto/alcatra-frango-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "lombo-ancho",
+          "nome": "Lombo + Ancho",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 229.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/churrasco-misto/lombo-ancho-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "lombo-cordeiro",
+          "nome": "Lombo + Cordeiro",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 229.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/churrasco-misto/lombo-cordeiro-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "lombo-file-mignon",
+          "nome": "Lombo + Filé Mignon",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 239.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/churrasco-misto/lombo-file-mignon-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "lombo-frango",
+          "nome": "Lombo + Frango",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 209.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/churrasco-misto/lombo-frango-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "cordeiro-ancho",
+          "nome": "Cordeiro + Ancho",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 279.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/churrasco-misto/cordeiro-ancho-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "cordeiro-file-mignon",
+          "nome": "Cordeiro + Filé Mignon",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 269.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/churrasco-misto/cordeiro-file-mignon-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "cordeiro-frango",
+          "nome": "Cordeiro + Frango",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 214.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/churrasco-misto/cordeiro-frango-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "file-mignon-ancho",
+          "nome": "Filé Mignon + Ancho",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 269.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/churrasco-misto/file-mignon-ancho-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "file-mignon-frango",
+          "nome": "Filé Mignon + Frango",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 229.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/churrasco-misto/file-mignon-frango-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "frango-ancho",
+          "nome": "Frango + Ancho",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 229.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/churrasco-misto/frango-ancho-1.jpg",
+          "destaque": false,
+          "pendente": null
+        }
+      ]
+    },
+    {
+      "id": "guarnicoes",
+      "nome": "Guarnições",
+      "grupo": "comidas",
+      "observacao": null,
+      "pendente": null,
+      "itens": [
+        {
+          "id": "arroz",
+          "nome": "Arroz",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 27.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/guarnicoes/arroz-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "farofa-a-moda",
+          "nome": "Farofa à Moda",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 68.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/guarnicoes/farofa-a-moda-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "arroz-biro-biro",
+          "nome": "Arroz Biro-Biro",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 34.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/guarnicoes/arroz-biro-biro-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "feijao-tropeiro",
+          "nome": "Feijão Tropeiro",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 38.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/guarnicoes/feijao-tropeiro-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "tutu-de-feijao",
+          "nome": "Tutu de Feijão",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 30.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/guarnicoes/tutu-de-feijao-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "feijao-simples",
+          "nome": "Feijão Simples",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 29.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/guarnicoes/feijao-simples-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "batatonese",
+          "nome": "Batatonese",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 32.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/guarnicoes/batatonese-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "omelete",
+          "nome": "Omelete",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 39.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/guarnicoes/omelete-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "ovo-frito",
+          "nome": "Ovo Frito",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 6.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/guarnicoes/ovo-frito-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "fritas-guarnicao",
+          "nome": "Fritas Guarnição",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 37.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/guarnicoes/fritas-guarnicao-1.jpg",
+          "destaque": false,
+          "pendente": null
+        }
+      ]
+    },
+    {
+      "id": "kids",
+      "nome": "Kids",
+      "grupo": "comidas",
+      "observacao": "Acompanham arroz, fritas e feijão simples.",
+      "pendente": null,
+      "itens": [
+        {
+          "id": "file-mignon",
+          "nome": "Filé Mignon",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 38.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/kids/file-mignon-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "lombo-suino",
+          "nome": "Lombo Suíno",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 28.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/kids/lombo-suino-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "file-de-frango",
+          "nome": "Filé de Frango",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 28.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/kids/file-de-frango-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "file-de-tilapia",
+          "nome": "Filé de Tilápia",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 32.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/kids/file-de-tilapia-1.jpg",
+          "destaque": false,
+          "pendente": null
+        }
+      ]
+    },
+    {
+      "id": "lanches",
+      "nome": "Lanches",
+      "grupo": "comidas",
+      "observacao": "Acompanham fritas, molho da casa e ketchup.",
+      "pendente": null,
+      "itens": [
+        {
+          "id": "file-mignon",
+          "nome": "Filé Mignon",
+          "descricao": "Bife de filé mignon, pão de sal, mussarela e tomate. Opcional de cebola e ovo.",
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 42.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/lanches/file-mignon-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "lombo-suino",
+          "nome": "Lombo Suíno",
+          "descricao": "Bife de lombo suíno, pão de sal, mussarela e tomate. Opcional de cebola e ovo.",
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 32.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/lanches/lombo-suino-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "file-de-frango",
+          "nome": "Filé de Frango",
+          "descricao": "Bife de filé de frango, pão de sal, mussarela e tomate. Opcional de cebola e ovo.",
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 32.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/lanches/file-de-frango-1.jpg",
+          "destaque": false,
+          "pendente": null
+        }
+      ]
+    },
+    {
+      "id": "aguas",
+      "nome": "Águas",
+      "grupo": "bebidas",
+      "observacao": null,
+      "pendente": null,
+      "itens": [
+        {
+          "id": "sao-lourenco-com-gas",
+          "nome": "São Lourenço com Gás",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 7.9
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/aguas/sao-lourenco-com-gas-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "sao-lourenco-sem-gas",
+          "nome": "São Lourenço sem Gás",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 6.9
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/aguas/sao-lourenco-sem-gas-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "prata-com-gas",
+          "nome": "Prata com Gás",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 7.9
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/aguas/prata-com-gas-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "prata-sem-gas",
+          "nome": "Prata sem Gás",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 6.9
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/aguas/prata-sem-gas-1.jpg",
+          "destaque": false,
+          "pendente": null
+        }
+      ]
+    },
+    {
+      "id": "refrigerantes-e-sucos",
+      "nome": "Refrigerantes e Sucos",
+      "grupo": "bebidas",
+      "observacao": null,
+      "sabores": [
+        "Laranja",
+        "Morango",
+        "Abacaxi",
+        "Abacaxi com Hortelã",
+        "Maracujá",
+        "Uva",
+        "Acerola",
+        "Caju",
+        "Manga",
+        "Pêssego e Limão"
+      ],
+      "pendente": null,
+      "itens": [
+        {
+          "id": "refrigerante-ks",
+          "nome": "Refrigerante KS",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 8.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/refrigerantes-e-sucos/refrigerante-ks-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "refrigerante-lata",
+          "nome": "Refrigerante Lata",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 8.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/refrigerantes-e-sucos/refrigerante-lata-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "tonica-lata",
+          "nome": "Tônica Lata",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 8.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/refrigerantes-e-sucos/tonica-lata-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "h2o",
+          "nome": "H2O",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 12.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/refrigerantes-e-sucos/h2o-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "suco-natural-jarra",
+          "nome": "Suco Natural (Jarra)",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 21.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/refrigerantes-e-sucos/suco-natural-jarra-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "suco-natural-copo",
+          "nome": "Suco Natural (Copo)",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 11.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/refrigerantes-e-sucos/suco-natural-copo-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "suco-natural-com-leite-jarra",
+          "nome": "Suco Natural com Leite (Jarra)",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 25.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/refrigerantes-e-sucos/suco-natural-com-leite-jarra-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "suco-natural-com-leite-copo",
+          "nome": "Suco Natural com Leite (Copo)",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 13.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/refrigerantes-e-sucos/suco-natural-com-leite-copo-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "suco-lata",
+          "nome": "Suco Lata",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 14.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/refrigerantes-e-sucos/suco-lata-1.jpg",
+          "destaque": false,
+          "pendente": null
+        }
+      ]
+    },
+    {
+      "id": "chopps",
+      "nome": "Chopps",
+      "grupo": "bebidas",
+      "observacao": null,
+      "pendente": null,
+      "itens": [
+        {
+          "id": "brahma",
+          "nome": "Brahma",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 11.9
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/chopps/brahma-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "brahma-black",
+          "nome": "Brahma Black",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 12.9
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/chopps/brahma-black-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "antarctica",
+          "nome": "Antarctica",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 11.9
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/chopps/antarctica-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "stella-pure-gold",
+          "nome": "Stella Pure Gold",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 12.9
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/chopps/stella-pure-gold-1.jpg",
+          "destaque": false,
+          "pendente": null
+        }
+      ]
+    },
+    {
+      "id": "cervejas-garrafa",
+      "nome": "Cervejas Garrafa",
+      "grupo": "bebidas",
+      "observacao": null,
+      "pendente": null,
+      "itens": [
+        {
+          "id": "original",
+          "nome": "Original",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 19.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/cervejas-garrafa/original-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "antarctica-pilsen",
+          "nome": "Antarctica Pilsen",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 17.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/cervejas-garrafa/antarctica-pilsen-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "brahma-pilsen",
+          "nome": "Brahma Pilsen",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 19.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/cervejas-garrafa/brahma-pilsen-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "corona-extra",
+          "nome": "Corona Extra",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 22.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/cervejas-garrafa/corona-extra-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "stella-artois",
+          "nome": "Stella Artois",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 20.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/cervejas-garrafa/stella-artois-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "stella-pure-gold",
+          "nome": "Stella Pure Gold",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 22.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/cervejas-garrafa/stella-pure-gold-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "spaten",
+          "nome": "Spaten",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 19.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/cervejas-garrafa/spaten-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "colorado",
+          "nome": "Colorado",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 24.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/cervejas-garrafa/colorado-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "patagonia",
+          "nome": "Patagônia",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 34.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/cervejas-garrafa/patagonia-1.jpg",
+          "destaque": false,
+          "pendente": null
+        }
+      ]
+    },
+    {
+      "id": "long-necks",
+      "nome": "Cervejas Long Neck",
+      "grupo": "bebidas",
+      "observacao": null,
+      "pendente": null,
+      "itens": [
+        {
+          "id": "stella-artois",
+          "nome": "Stella Artois",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 13.9
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/long-necks/stella-artois-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "stella-pure-gold",
+          "nome": "Stella Pure Gold",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 13.9
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/long-necks/stella-pure-gold-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "corona-extra",
+          "nome": "Corona Extra",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 14.9
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/long-necks/corona-extra-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "corona-cero",
+          "nome": "Corona Cero",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 14.9
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/long-necks/corona-cero-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "budweiser",
+          "nome": "Budweiser",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 13.9
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/long-necks/budweiser-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "brahma-malzbier",
+          "nome": "Brahma Malzbier",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 13.9
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/long-necks/brahma-malzbier-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "caracu",
+          "nome": "Caracu",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 12.9
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/long-necks/caracu-1.jpg",
+          "destaque": false,
+          "pendente": null
+        }
+      ]
+    },
+    {
+      "id": "drinks",
+      "nome": "Drinks",
+      "grupo": "bebidas",
+      "observacao": null,
+      "pendente": null,
+      "itens": [
+        {
+          "id": "caipirinha-do-roda",
+          "nome": "Caipirinha do Roda",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 24.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/drinks/caipirinha-do-roda-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "caipiroska",
+          "nome": "Caipiroska",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 29.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/drinks/caipiroska-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "caipifruta-cachaca",
+          "nome": "Caipifruta (Cachaça)",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 29.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/drinks/caipifruta-cachaca-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "caipifruta-vodka",
+          "nome": "Caipifruta (Vodka)",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 32.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/drinks/caipifruta-vodka-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "cozumel-chopp",
+          "nome": "Cozumel Chopp",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 28.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/drinks/cozumel-chopp-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "cozumel-long-neck",
+          "nome": "Cozumel Long Neck",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 29.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/drinks/cozumel-long-neck-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "cozumel-sem-alcool",
+          "nome": "Cozumel Sem Álcool",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 29.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/drinks/cozumel-sem-alcool-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "gin-tonica-tanqueray",
+          "nome": "Gin Tônica Tanqueray",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 32.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/drinks/gin-tonica-tanqueray-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "aperol-spritz",
+          "nome": "Aperol Spritz",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 32.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/drinks/aperol-spritz-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "moscow-mule",
+          "nome": "Moscow Mule",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 36.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/drinks/moscow-mule-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "gin-gin-mule",
+          "nome": "Gin Gin Mule",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 38.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/drinks/gin-gin-mule-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "whisky-sour",
+          "nome": "Whisky Sour",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 36.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/drinks/whisky-sour-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "negroni",
+          "nome": "Negroni",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 36.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/drinks/negroni-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "fitzgerald",
+          "nome": "Fitzgerald",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 26.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/drinks/fitzgerald-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "dry-martini",
+          "nome": "Dry Martini",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 28.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/drinks/dry-martini-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "cosmopolitan",
+          "nome": "Cosmopolitan",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 34.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/drinks/cosmopolitan-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "carajillo",
+          "nome": "Carajillo",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 36.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/drinks/carajillo-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "mojito",
+          "nome": "Mojito",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 27.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/drinks/mojito-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "margarita",
+          "nome": "Margarita",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 36.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/drinks/margarita-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "cuba-libre",
+          "nome": "Cuba Libre",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 24.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/drinks/cuba-libre-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "batida-de-frutas",
+          "nome": "Batida de Frutas",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 34.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/drinks/batida-de-frutas-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "batida-de-frutas-sem-alcool",
+          "nome": "Batida de Frutas Sem Álcool",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 32.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/drinks/batida-de-frutas-sem-alcool-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "pina-colada",
+          "nome": "Piña Colada",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 30.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/drinks/pina-colada-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "sex-on-the-beach",
+          "nome": "Sex on the Beach",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 29.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/drinks/sex-on-the-beach-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "espanhola",
+          "nome": "Espanhola",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 32.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/drinks/espanhola-1.jpg",
+          "destaque": false,
+          "pendente": null
+        }
+      ]
+    },
+    {
+      "id": "doses",
+      "nome": "Doses",
+      "grupo": "bebidas",
+      "observacao": null,
+      "pendente": null,
+      "itens": [
+        {
+          "id": "whisky-chivas-regal-12-anos-80-ml",
+          "nome": "Whisky Chivas Regal 12 anos (80 ml)",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 36.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/doses/whisky-chivas-regal-12-anos-80-ml-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "whisky-chivas-regal-18-anos-80-ml",
+          "nome": "Whisky Chivas Regal 18 anos (80 ml)",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 54.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/doses/whisky-chivas-regal-18-anos-80-ml-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "whisky-johnnie-walker-black-80-ml",
+          "nome": "Whisky Johnnie Walker Black (80 ml)",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 38.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/doses/whisky-johnnie-walker-black-80-ml-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "whisky-johnnie-walker-red-80-ml",
+          "nome": "Whisky Johnnie Walker Red (80 ml)",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 29.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/doses/whisky-johnnie-walker-red-80-ml-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "vodka-absolut-50-ml",
+          "nome": "Vodka Absolut (50 ml)",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 16.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/doses/vodka-absolut-50-ml-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "campari-50-ml",
+          "nome": "Campari (50 ml)",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 24.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/doses/campari-50-ml-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "tequila-jose-cuervo-gold-50-ml",
+          "nome": "Tequila José Cuervo Gold (50 ml)",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 27.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/doses/tequila-jose-cuervo-gold-50-ml-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "tequila-jose-cuervo-silver-50-ml",
+          "nome": "Tequila José Cuervo Silver (50 ml)",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 25.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/doses/tequila-jose-cuervo-silver-50-ml-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "rum-bacardi-50-ml",
+          "nome": "Rum Bacardi (50 ml)",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 16.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/doses/rum-bacardi-50-ml-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "conhaque-presidente-50-ml",
+          "nome": "Conhaque Presidente (50 ml)",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 8.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/doses/conhaque-presidente-50-ml-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "cachaca-mineira-50-ml",
+          "nome": "Cachaça Mineira (50 ml)",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 6.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/doses/cachaca-mineira-50-ml-1.jpg",
+          "destaque": false,
+          "pendente": null
+        }
+      ]
+    },
+    {
+      "id": "sobremesas",
+      "nome": "Sobremesas",
+      "grupo": "para-finalizar",
+      "observacao": null,
+      "pendente": null,
+      "itens": [
+        {
+          "id": "petit-gateau",
+          "nome": "Petit Gateau",
+          "descricao": "Delicioso bolinho de chocolate quente, acompanhado de sorvete de baunilha.",
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 26.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/sobremesas/petit-gateau-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "goiabada-cascao-com-sorvete-de-queijo",
+          "nome": "Goiabada Cascão com Sorvete de Queijo",
+          "descricao": "Goiabada cascão regional, gratinada e servida com sorvete de queijo. Uma combinação perfeita de sabores mineiros.",
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 24.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/sobremesas/goiabada-cascao-com-sorvete-de-queijo-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "brownie-gateau",
+          "nome": "Brownie Gateau",
+          "descricao": "Brownie artesanal acompanhado de sorvete de baunilha.",
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 28.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/sobremesas/brownie-gateau-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "creme-de-papaya-com-cassis",
+          "nome": "Creme de Papaya com Cassis",
+          "descricao": "Cremoso creme de mamão com o toque marcante e frutado do licor de cassis.",
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 28.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/sobremesas/creme-de-papaya-com-cassis-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "pratim-de-mineiro",
+          "nome": "Pratim de Mineiro",
+          "descricao": "Uma seleção de sabores autênticos de Minas Gerais: doce de figo, queijo Canastra, goiabada cascão e doce de leite regional.",
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 26.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/sobremesas/pratim-de-mineiro-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "pudim-canastra",
+          "nome": "Pudim Canastra",
+          "descricao": "Tradicional pudim de leite condensado, com calda de caramelo e o autêntico sabor mineiro.",
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 18.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/sobremesas/pudim-canastra-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "arroz-doce",
+          "nome": "Arroz Doce",
+          "descricao": "Receita artesanal da casa, preservada há décadas e repleta de tradição e sabor.",
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 14.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/sobremesas/arroz-doce-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "coalhada-do-roda",
+          "nome": "Coalhada do Roda",
+          "descricao": "Coalhada artesanal, receita tradicional da casa, acompanhada de geleia de frutas vermelhas e granola crocante.",
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 15.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/sobremesas/coalhada-do-roda-1.jpg",
+          "destaque": false,
+          "pendente": null
+        }
+      ]
+    },
+    {
+      "id": "cafes",
+      "nome": "Cafés",
+      "grupo": "para-finalizar",
+      "observacao": null,
+      "pendente": null,
+      "itens": [
+        {
+          "id": "cafe-expresso",
+          "nome": "Café Expresso",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 10.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/cafes/cafe-expresso-1.jpg",
+          "destaque": false,
+          "pendente": "não veio na resposta — continua no cardápio?"
+        },
+        {
+          "id": "cappuccino",
+          "nome": "Cappuccino",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 10.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/cafes/cappuccino-1.jpg",
+          "destaque": false,
+          "pendente": null
+        }
+      ]
+    },
+    {
+      "id": "licores",
+      "nome": "Licores Digestivos",
+      "grupo": "para-finalizar",
+      "observacao": null,
+      "pendente": null,
+      "itens": [
+        {
+          "id": "amarula-60-ml",
+          "nome": "Amarula (60 ml)",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 28.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/licores/amarula-60-ml-1.jpg",
+          "destaque": false,
+          "pendente": null
+        },
+        {
+          "id": "licor-43-60-ml",
+          "nome": "Licor 43 (60 ml)",
+          "descricao": null,
+          "precos": [
+            {
+              "rotulo": null,
+              "valor": 38.0
+            }
+          ],
+          "serve": null,
+          "porcao": null,
+          "foto": "assets/fotos/licores/licor-43-60-ml-1.jpg",
+          "destaque": false,
+          "pendente": null
+        }
+      ]
+    }
+  ]
+}
