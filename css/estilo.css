@@ -190,9 +190,167 @@ a {
   color: var(--dourado);
 }
 
+/* ---------- Cardápio ---------- */
+.cardapio {
+  max-width: 1100px;
+  margin-inline: auto;
+  padding: 3rem 1.25rem;
+}
+
+.cardapio > h2 {
+  font-size: 2rem;
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.cardapio-aviso {
+  text-align: center;
+}
+
+.categoria {
+  margin-bottom: 3rem;
+}
+
+.categoria-titulo {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.categoria-observacao,
+.categoria-sabores {
+  margin-bottom: 1rem;
+}
+
+.categoria-sabores {
+  margin-top: 1rem;
+}
+
+/* Ícone pintado via máscara: o SVG vira um molde e o CSS pinta de terracota (um <img> sairia preto) */
+.icone {
+  flex-shrink: 0;
+  width: 1.5rem;
+  height: 1.5rem;
+  background-color: var(--terracota);
+  -webkit-mask: var(--icone) center / contain no-repeat;
+  mask: var(--icone) center / contain no-repeat;
+}
+
+.icone-espeto { --icone: url(../assets/icones/espeto.svg); }
+.icone-chama { --icone: url(../assets/icones/chama.svg); }
+.icone-caneca { --icone: url(../assets/icones/caneca.svg); }
+
+/* Grade: 1 coluna no celular (2 a partir de 768px, lá embaixo) */
+.itens {
+  display: grid;
+  gap: 0.75rem;
+  padding: 0;
+  list-style: none;
+}
+
+/* Card: texto à esquerda, foto à direita (a coluna da foto some quando não há foto) */
+.card {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 1rem;
+  padding: 1rem;
+  border-radius: 4px;
+  background-color: var(--marrom);
+}
+
+.card-texto {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.card-nome,
+.lista-nome {
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.card-foto {
+  width: 96px;
+  height: 96px;
+  border-radius: 4px;
+  object-fit: cover; /* recorta a foto em quadrado sem distorcer */
+}
+
+/* Item sem foto numa categoria com fotos: a roda em baixa opacidade.
+   "screen" faz o preto do símbolo sumir sobre o marrom, sobrando só a roda */
+.card-foto-vazia {
+  position: relative;
+  background-color: var(--marrom);
+}
+
+.card-foto-vazia::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: url(../assets/logos/simbolo-fundo-preto.jpg) center / 80% no-repeat;
+  mix-blend-mode: screen;
+  opacity: 0.15;
+}
+
+.etiquetas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.etiqueta {
+  padding: 0.1rem 0.6rem;
+  border: 1px solid var(--areia);
+  border-radius: 999px;
+  font-size: 0.875rem;
+}
+
+/* Preço em areia semibold: dourado sobre marrom tem contraste 3,5 (abaixo de 4,5) */
+.precos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1.25rem;
+  margin-top: auto;
+}
+
+.preco {
+  display: flex;
+  flex-direction: column;
+  font-weight: 600;
+}
+
+.preco-rotulo {
+  font-size: 0.875rem;
+  font-weight: 400;
+}
+
+/* Lista compacta: nome à esquerda, preço à direita, separados por um fio marrom */
+.lista-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  padding-block: 0.75rem;
+  border-bottom: 1px solid var(--marrom);
+}
+
+.lista-item .precos {
+  flex-shrink: 0;
+  margin-top: 0;
+  text-align: right;
+}
+
 /* ---------- Telas maiores ---------- */
 @media (min-width: 768px) {
   .hero-logo {
     width: 240px;
+  }
+
+  .itens {
+    grid-template-columns: 1fr 1fr;
+    gap: 0.75rem 1.5rem;
   }
 }

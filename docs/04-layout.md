@@ -38,7 +38,7 @@ Fundo vermelho, texto areia, uma linha, com botão de fechar. Deve ser ligada e 
 - **Destaques** (carrossel horizontal) com itens `destaque: true`. PENDENTE: a cliente escolher. Esconder a seção se não houver nenhum.
 - **Cards** com foto à direita, nome, descrição e preço:
   - celular: 1 coluna; tablet e computador: 2 colunas.
-  - fundo marrom, nome em areia, preço em dourado.
+  - fundo marrom, nome em areia, preço em areia semibold (dourado sobre marrom não passa no contraste).
   - **Meia/Inteira** ou **Meio/Completo** lado a lado, os dois visíveis.
   - "Serve 3" e "9 unid." como etiquetas pequenas.
   - **Fotos com `loading="lazy"`**: com 188 itens, carregar tudo de uma vez trava o 4G.

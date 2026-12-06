@@ -13,6 +13,8 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Forum&family=Roboto:wght@300;400;600&display=swap">
 
   <link rel="stylesheet" href="css/estilo.css">
+  <!-- defer: o script espera o HTML carregar, sem atrasar a página -->
+  <script src="js/cardapio.js" defer></script>
 </head>
 <body>
 
@@ -31,10 +33,7 @@
         <!-- PENDENTE: status "Aberto agora" e "Hoje: …" entram na Etapa 8, quando chegarem os horários -->
 
         <div class="hero-acoes">
-          <a class="botao botao-principal" href="#cardapio">
-            <img src="assets/icones/talheres.svg" width="20" height="20" alt="">
-            Ver Cardápio
-          </a>
+          <a class="botao botao-principal" href="#cardapio">Ver Cardápio</a>
           <div class="hero-acoes-secundarias">
             <!-- PENDENTE: link do delivery. Para ligar: preencha o href e apague o "hidden" -->
             <a class="botao botao-contorno" href="#" target="_blank" rel="noopener" hidden>Delivery</a>
@@ -59,7 +58,13 @@
     </section>
 
     <!-- Cardápio: o id "cardapio" é o destino do QR code das mesas (/#cardapio). Não renomear. -->
-    <section id="cardapio"></section>
+    <section id="cardapio" class="cardapio">
+      <h2>Cardápio</h2>
+      <!-- Preenchido pelo js/cardapio.js a partir de dados/cardapio.json -->
+      <div id="cardapio-conteudo">
+        <p class="cardapio-aviso">Carregando o cardápio…</p>
+      </div>
+    </section>
 
     <!-- Nossa História (Etapa 6) -->
     <section id="historia"></section>

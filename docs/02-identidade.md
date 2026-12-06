@@ -10,7 +10,7 @@ O contraste foi medido sobre o fundo preto. Regra de acessibilidade: mínimo 4,5
 |---|---|---|---|---|
 | Preto | `#000000` | Força e tradição | — | **Fundo principal** |
 | Areia | `#F9F6EA` | Substitui o branco | 19,4 | **Todo o texto** e logos |
-| Dourado | `#A17737` | O calor das brasas | 5,2 | **Destaque principal**: botão "Ver Cardápio", preços, categoria ativa, linhas finas |
+| Dourado | `#A17737` | O calor das brasas | 5,2 | **Destaque principal**: botão "Ver Cardápio", categoria ativa, linhas finas. **Não nos preços**: sobre o marrom dos cards o contraste cai para 3,5 (abaixo de 4,5); preços ficam em areia semibold |
 | Marrom | `#46220F` | Madeira e couro | 1,4 | **Só superfície**: fundo dos cards e do cabeçalho fixo |
 | Terracota | `#AA4825` | Tijolos | 3,7 | **Destaque raro**: ícones, status "Fechado agora" |
 | Vermelho | `#751717` | A carne | 1,9 | **Reservado**: fundo da faixa de aviso/campanha, com texto areia (contraste 10,2) |
@@ -64,9 +64,9 @@ SVGs de uma cor só, criados pela NaMesa. No site, troque o `fill` por `currentC
 
 | Arquivo | Ícone | Uso |
 |---|---|---|
-| `talheres.svg` | Garfo e faca cruzados | Botão Ver Cardápio |
+| `espeto.svg` | Espetinho de churrasco | Categoria Churrasco |
 | `livro.svg` | Livro aberto com coração | Seção Nossa História |
-| `chama.svg` | Chama | Categoria Churrasco |
+| `chama.svg` | Chama | Destaques / Especiais da Casa |
 | `caneca.svg` | Caneca de chopp | Categorias de bebidas |
 | `calendario.svg` | Calendário | Horários |
 

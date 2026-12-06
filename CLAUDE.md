@@ -54,7 +54,7 @@ js/
 5. **Nunca use branco puro (`#FFFFFF`).** O "branco" da marca é o areia `#F9F6EA`.
 6. **Não use os grafismos de caminhão** (as faixas ornamentadas). Decisão da cliente: o site é sóbrio, só a paleta entra.
 7. **Mobile primeiro.** Escreva o CSS para o celular e adapte para telas maiores com `min-width`.
-8. Foto que não existir: mostre um espaço neutro (fundo marrom com o símbolo da roda em baixa opacidade). Nunca uma imagem quebrada.
+8. Foto que não existir: nunca uma imagem quebrada. A roda (fundo marrom com o símbolo em baixa opacidade) só aparece quando falta foto num item de uma categoria que tem outras fotos. Categoria sem nenhuma foto usa card sem o espaço da foto.
 
 ## Método de trabalho
 
