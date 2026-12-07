@@ -71,5 +71,6 @@ js/
 - Confirmação do Café Expresso e do preço da Tilápia à Parmegiana
 - Itens em destaque no cardápio
 - Ícones de localização, delivery e telefone (provisórios até a NaMesa entregar)
+- Remover o `noindex` do `index.html` no lançamento oficial (só existe para a prévia no GitHub Pages)
 
 Use um valor provisório claramente marcado com `<!-- PENDENTE -->` ou `// PENDENTE` onde faltar informação.
