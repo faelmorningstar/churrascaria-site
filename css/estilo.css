@@ -16,6 +16,10 @@
   --fonte-titulo: 'Forum', Georgia, serif;
   --fonte-texto: 'Roboto', Arial, sans-serif;
 
+  /* Alturas do topo fixo. O js/navegacao.js lê estas mesmas variáveis: mude só aqui */
+  --altura-cabecalho: 48px; /* logo com 40px de altura (mínimo do guia) + folga */
+  --altura-barra: 48px;     /* links com 44px de área de toque */
+
   /* Barras de rolagem e campos nativos no modo escuro */
   color-scheme: dark;
 }
@@ -55,14 +59,21 @@ input {
 }
 
 /* ---------- Base ---------- */
-html {
-  scroll-behavior: smooth; /* rolagem suave ao tocar nos atalhos */
+/* Rolagem suave ao tocar nos atalhos (a página e a faixa da barra de categorias) */
+html,
+.barra-trilho {
+  scroll-behavior: smooth;
 }
 
-/* Quem pede menos movimento no sistema não recebe animação de rolagem */
+/* Quem pede menos movimento no sistema não recebe animação de rolagem nem do cabeçalho */
 @media (prefers-reduced-motion: reduce) {
-  html {
+  html,
+  .barra-trilho {
     scroll-behavior: auto;
+  }
+
+  .cabecalho {
+    transition: none;
   }
 }
 
@@ -122,6 +133,34 @@ a {
 .botao-contorno {
   border: 1px solid var(--areia);
   color: var(--areia);
+}
+
+/* ---------- Cabeçalho fixo compacto ---------- */
+/* Escondido acima da tela; desce quando o JS põe .visivel.
+   visibility também esconde do Tab: ninguém foca um logo invisível */
+.cabecalho {
+  position: fixed;
+  inset: 0 0 auto;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  height: var(--altura-cabecalho);
+  /* Alinha o logo com a borda do cardápio, também nas telas largas */
+  padding-inline: max(1.25rem, calc((100% - 1100px) / 2 + 1.25rem));
+  background-color: var(--marrom);
+  transform: translateY(-100%);
+  visibility: hidden;
+  transition: transform 0.3s, visibility 0.3s;
+}
+
+.cabecalho.visivel {
+  transform: none;
+  visibility: visible;
+}
+
+.cabecalho-logo img {
+  width: auto;
+  height: 40px; /* mínimo do guia da marca para o logo horizontal */
 }
 
 /* ---------- Primeira tela (hero) ---------- */
@@ -236,6 +275,8 @@ a {
 .cardapio {
   max-width: 1100px;
   margin-inline: auto;
+  /* 3rem em cima = altura do cabeçalho: no pulo para #cardapio (QR code) o título fica livre dele.
+     Sem scroll-margin de propósito: a folga deixaria a primeira tela à vista e o cabeçalho não apareceria */
   padding: 3rem 1.25rem;
 }
 
@@ -249,8 +290,120 @@ a {
   text-align: center;
 }
 
+/* Ao pular para uma categoria, o título para logo abaixo de cabeçalho + barra, com folga */
 .categoria {
   margin-bottom: 3rem;
+  scroll-margin-top: calc(var(--altura-cabecalho) + var(--altura-barra) + 1rem);
+}
+
+/* ---------- Barra de categorias ---------- */
+/* sticky: gruda abaixo do cabeçalho só enquanto se está no cardápio; depois vai embora com ele */
+.barra {
+  position: sticky;
+  top: var(--altura-cabecalho);
+  z-index: 10;
+  display: flex;
+  height: var(--altura-barra);
+  margin-bottom: 1.5rem;
+  background-color: var(--preto);
+}
+
+/* A faixa que desliza. A borda direita se desfaz num degradê: sinal de que há mais para o lado */
+.barra-trilho {
+  position: relative; /* referência do offsetLeft no js/navegacao.js */
+  display: flex;
+  align-items: center;
+  flex: 1;
+  overflow-x: auto;
+  padding-right: 2rem; /* deixa a última categoria sair de dentro do degradê */
+  scrollbar-width: none; /* sem barra de rolagem visível (o dedo e as setas bastam) */
+  -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 2rem), transparent);
+  mask-image: linear-gradient(to right, #000 calc(100% - 2rem), transparent);
+}
+
+.barra-trilho::-webkit-scrollbar {
+  display: none; /* Safari */
+}
+
+.barra-grupo {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  flex-shrink: 0;
+}
+
+/* Nome do grupo preso à esquerda enquanto se desliza pelo grupo; o próximo grupo o empurra para fora.
+   Fundo preto para as categorias passarem por baixo dele. É link: leva à primeira categoria do grupo */
+.barra-grupo-nome {
+  position: sticky;
+  left: 0;
+  z-index: 1;
+  align-self: stretch;
+  display: flex;
+  align-items: center;
+  padding-right: 0.75rem;
+  border-right: 1px solid var(--marrom);
+  background-color: var(--preto);
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  white-space: nowrap;
+  text-decoration: none;
+}
+
+/* Afasta cada grupo do anterior */
+.barra-grupo + .barra-grupo {
+  margin-left: 0.75rem;
+}
+
+.barra-link {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 0.9rem;
+  border-radius: 999px;
+  white-space: nowrap;
+  text-decoration: none;
+}
+
+/* Categoria atual: mesmo padrão do botão Ver Cardápio (texto preto: contraste 5,2; areia teria 3,7) */
+.barra-link[aria-current] {
+  background-color: var(--dourado);
+  color: var(--preto);
+  font-weight: 600;
+}
+
+/* Setas: escondidas no celular, que desliza com o dedo */
+.barra-seta {
+  display: none;
+}
+
+/* Só para quem tem mouse: rolam a faixa uma "página" para o lado */
+@media (hover: hover) {
+  .barra-seta {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 44px;
+    padding: 0 0 4px; /* o "‹" da fonte fica um pouco abaixo do centro */
+    border: 0;
+    background: none;
+    font-size: 1.75rem;
+    line-height: 1;
+    cursor: pointer;
+  }
+
+  /* Na ponta a seta some, mas guarda o lugar: a faixa não "pula" para o lado */
+  .barra-seta.escondida {
+    visibility: hidden;
+  }
+
+  .barra-link:not([aria-current]):hover,
+  .barra-grupo-nome:hover {
+    background-color: var(--marrom);
+  }
 }
 
 .categoria-titulo {

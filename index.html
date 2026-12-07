@@ -18,11 +18,17 @@
   <!-- defer: o script espera o HTML carregar, sem atrasar a página -->
   <script src="js/cardapio.js" defer></script>
   <script src="js/video.js" defer></script>
+  <script src="js/navegacao.js" defer></script>
 </head>
 <body>
 
-  <!-- Cabeçalho fixo com logo horizontal (Etapas 3/4) -->
-  <header></header>
+  <!-- Cabeçalho fixo compacto: escondido na primeira tela, o js/navegacao.js mostra quando ela sai de vista -->
+  <header class="cabecalho">
+    <a class="cabecalho-logo" href="#inicio">
+      <img src="assets/logos/logo-horizontal-dourado-480.png" width="480" height="181"
+           alt="Churrascaria Roda Branca: voltar ao início">
+    </a>
+  </header>
 
   <main>
     <!-- Primeira tela: tudo o que o cliente procura, sem precisar de menu -->

@@ -148,6 +148,31 @@ function categoriaHTML(categoria) {
     </section>`;
 }
 
+// Barra de categorias: um bloco por grupo do JSON (Comidas, Bebidas, Para Finalizar).
+// O nome do grupo fica preso à esquerda enquanto se desliza pelas categorias dele (só CSS).
+// As setas são só para mouse (o CSS esconde no celular); teclado e leitor de tela usam os links
+function barraHTML(dados) {
+  const grupos = dados.grupos.map((grupo) => {
+    const categorias = dados.categorias.filter((categoria) => categoria.grupo === grupo.id);
+    if (categorias.length === 0) return ''; // grupo vazio no JSON: fica fora da barra em vez de quebrar o cardápio
+    const links = categorias
+      .map((categoria) => `<a class="barra-link" href="#${escaparHTML(categoria.id)}">${escaparHTML(categoria.nome)}</a>`)
+      .join('');
+    // O nome do grupo também é link: leva à primeira categoria dele (BEBIDAS → Águas)
+    return `
+      <div class="barra-grupo">
+        <a class="barra-grupo-nome" href="#${escaparHTML(categorias[0].id)}">${escaparHTML(grupo.nome)}</a>${links}
+      </div>`;
+  }).join('');
+
+  return `
+    <nav class="barra" aria-label="Categorias do cardápio">
+      <button type="button" class="barra-seta barra-seta-esquerda" tabindex="-1" aria-hidden="true">‹</button>
+      <div class="barra-trilho">${grupos}</div>
+      <button type="button" class="barra-seta barra-seta-direita" tabindex="-1" aria-hidden="true">›</button>
+    </nav>`;
+}
+
 async function carregarCardapio() {
   const destino = document.getElementById('cardapio-conteudo');
   try {
@@ -156,7 +181,7 @@ async function carregarCardapio() {
     if (!resposta.ok) throw new Error(`HTTP ${resposta.status}`);
     const dados = await resposta.json();
     // Monta tudo num texto só e escreve na página uma vez (mais rápido que 188 escritas)
-    destino.innerHTML = dados.categorias.map(categoriaHTML).join('');
+    destino.innerHTML = barraHTML(dados) + dados.categorias.map(categoriaHTML).join('');
 
     // O navegador pula para o #endereço (ex.: /#cardapio do QR code) antes do cardápio existir,
     // e a montagem interrompe o pulo no meio. Refaz o pulo, direto, agora que tudo está na página.
