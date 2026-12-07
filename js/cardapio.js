@@ -126,6 +126,9 @@ async function carregarCardapio() {
         Não conseguimos carregar o cardápio agora.
         Ligue para <a href="tel:+553535211836">(35) 3521-1836</a>.
       </p>`;
+  } finally {
+    // Avisa o js/video.js que a página já está na posição final (com ou sem erro)
+    document.dispatchEvent(new Event('cardapio-pronto'));
   }
 }
 

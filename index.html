@@ -15,6 +15,7 @@
   <link rel="stylesheet" href="css/estilo.css">
   <!-- defer: o script espera o HTML carregar, sem atrasar a página -->
   <script src="js/cardapio.js" defer></script>
+  <script src="js/video.js" defer></script>
 </head>
 <body>
 
@@ -24,6 +25,9 @@
   <main>
     <!-- Primeira tela: tudo o que o cliente procura, sem precisar de menu -->
     <section id="inicio" class="hero">
+      <!-- Vídeo de fundo (decoração). Sem src de propósito: o js/video.js escolhe vertical ou horizontal -->
+      <video class="hero-video" autoplay muted loop playsinline aria-hidden="true"></video>
+
       <div class="hero-conteudo">
         <h1>
           <img class="hero-logo" src="assets/logos/logo-circular-dourado-480.png"

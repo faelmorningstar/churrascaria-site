@@ -29,7 +29,8 @@ Fundo vermelho, texto areia, uma linha, com botão de fechar. Deve ser ligada e 
 - **"Ver Cardápio":** botão preenchido em dourado (ação principal). **Delivery** e **Como chegar:** contorno areia.
 - "Como chegar" abre o Google Maps com o endereço.
 - Altura: perto da tela inteira no celular, usando unidades que respeitam a barra do navegador (`svh`).
-- PENDENTE: o vídeo. Até ele chegar, use fundo preto com degradê marrom sutil.
+- A versão (vertical/horizontal) segue `(orientation: portrait)`, no CSS (capa) e no `js/video.js` (vídeo), e troca ao girar a tela. Economia de dados (`saveData`) também mostra só a capa. O vídeo só é baixado quando a primeira tela aparece e pausa fora de vista.
+- Reavaliar na Etapa 10: celular deitado recebe o vídeo horizontal (6,9 MB).
 
 ### 2. Cardápio (o coração do site)
 - **Barra de categorias fixa** no topo ao rolar, deslizando na horizontal no celular, com a **categoria atual destacada automaticamente** durante a rolagem (`IntersectionObserver`). Tocar numa categoria rola até ela.
@@ -79,5 +80,5 @@ Logo circular areia, Instagram, endereço, telefone e "Desde 1967".
 6. Nossa História
 7. Horários, localização e rodapé
 8. Status "Aberto agora" (quando os horários chegarem)
-9. Vídeo da primeira tela (quando o Rafael entregar)
+9. Vídeo da primeira tela (antecipada: feita logo depois da Etapa 3, para a demonstração à cliente)
 10. SEO, Open Graph, favicon e revisão de acessibilidade e desempenho
