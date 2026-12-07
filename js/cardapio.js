@@ -49,14 +49,57 @@ function etiquetasHTML(item) {
   return `<p class="etiquetas">${etiquetas.map((t) => `<span class="etiqueta">${t}</span>`).join('')}</p>`;
 }
 
-// Foto do card. Usa a miniatura (pasta mini/) do caminho que está no JSON.
+// A miniatura tem o mesmo nome da foto grande, dentro da pasta mini/
+const miniaturaDe = (foto) => foto.replace('assets/fotos/cardapio/', 'assets/fotos/cardapio/mini/');
+
+// O que o leitor de tela anuncia no botão: a foto que aparece no próximo toque
+function rotuloProximaFoto(nome, indiceProxima, total) {
+  return `Próxima foto de ${nome} (${indiceProxima + 1} de ${total})`;
+}
+
+// Foto do card (miniatura). Com mais de uma foto, vira um botão que troca a foto a cada toque.
 // Sem foto: a roda aparece só se a categoria tem outras fotos; senão, o card fica sem o espaço da foto.
 function fotoHTML(item, categoriaTemFoto) {
-  if (item.foto) {
-    const miniatura = item.foto.replace('assets/fotos/cardapio/', 'assets/fotos/cardapio/mini/');
-    return `<img class="card-foto" src="${escaparHTML(miniatura)}" width="96" height="96" loading="lazy" alt="">`;
+  if (!item.foto) {
+    return categoriaTemFoto ? '<div class="card-foto card-foto-vazia"></div>' : '';
   }
-  return categoriaTemFoto ? '<div class="card-foto card-foto-vazia"></div>' : '';
+  const fotos = [item.foto, ...(item.fotosExtras || [])].map(miniaturaDe);
+  const img = `<img class="card-foto" src="${escaparHTML(fotos[0])}" width="96" height="96" loading="lazy" alt="">`;
+  if (fotos.length < 2) return img;
+
+  return `
+    <button type="button" class="card-foto-botao" data-fotos="${escaparHTML(JSON.stringify(fotos))}" data-atual="0"
+            aria-label="${escaparHTML(rotuloProximaFoto(item.nome, 1, fotos.length))}">
+      ${img}
+      <span class="card-foto-seta" aria-hidden="true">›</span>
+    </button>`;
+}
+
+// Toque na miniatura: mostra a próxima foto (1 → 2 → 3 → volta para a 1)
+async function mostrarProximaFoto(botao) {
+  if (botao.dataset.trocando) return; // toque enquanto a próxima ainda carrega: ignora, para não embaralhar
+  const fotos = JSON.parse(botao.dataset.fotos);
+  const proxima = (Number(botao.dataset.atual) + 1) % fotos.length;
+
+  // Primeiro toque: já pede as fotos seguintes, para os próximos toques serem instantâneos
+  if (proxima === 1) fotos.slice(2).forEach((foto) => { new Image().src = foto; });
+
+  botao.dataset.trocando = 'sim';
+  try {
+    // Baixa e prepara a próxima fora da tela; a foto atual continua visível até ela ficar pronta
+    const nova = new Image();
+    nova.src = fotos[proxima];
+    await nova.decode();
+
+    botao.querySelector('img').src = fotos[proxima];
+    botao.dataset.atual = proxima;
+    const nome = botao.closest('.card').querySelector('.card-nome').textContent;
+    botao.setAttribute('aria-label', rotuloProximaFoto(nome, (proxima + 1) % fotos.length, fotos.length));
+  } catch {
+    // Falhou (arquivo faltando, internet caiu): a foto atual fica na tela, sem erro
+  } finally {
+    delete botao.dataset.trocando;
+  }
 }
 
 function cardHTML(item, categoriaTemFoto) {
@@ -131,5 +174,11 @@ async function carregarCardapio() {
     document.dispatchEvent(new Event('cardapio-pronto'));
   }
 }
+
+// Um "ouvido" só para todas as miniaturas (os cards ainda nem existem quando esta linha roda)
+document.getElementById('cardapio-conteudo').addEventListener('click', (evento) => {
+  const botao = evento.target.closest('.card-foto-botao');
+  if (botao) mostrarProximaFoto(botao);
+});
 
 carregarCardapio();
